@@ -1,0 +1,5166 @@
+[
+  {
+    "num": "01",
+    "title": "欢迎来到未来",
+    "totalChars": 19529,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 268,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_2",
+        "chars": 259,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 开场：站在历史的交叉路口",
+        "anchor": "1",
+        "chars": 420,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "2. AI 时代的焦虑：这门课为什么存在",
+        "anchor": "2-ai",
+        "chars": 866,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "2.1 \"AI 替我上大学\"",
+            "anchor": "21-ai",
+            "chars": 247
+          },
+          {
+            "title": "2.2 两种焦虑",
+            "anchor": "22",
+            "chars": 170
+          },
+          {
+            "title": "2.3 一份\"零分简历\"",
+            "anchor": "23",
+            "chars": 267
+          },
+          {
+            "title": "2.4 这门课的目的",
+            "anchor": "24",
+            "chars": 149
+          }
+        ]
+      },
+      {
+        "title": "3. 课程怎么上：把教学当成一场演出",
+        "anchor": "3",
+        "chars": 699,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "3.1 案例驱动、松散组织",
+            "anchor": "31",
+            "chars": 109
+          },
+          {
+            "title": "3.2 幻灯片本身就是 AI 生成的",
+            "anchor": "32-ai",
+            "chars": 395
+          },
+          {
+            "title": "3.3 上课是表演，表演要复盘",
+            "anchor": "33",
+            "chars": 164
+          }
+        ]
+      },
+      {
+        "title": "4. 课程政策：Token、考核与简历",
+        "anchor": "4-token",
+        "chars": 1164,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "4.1 Token 自费",
+            "anchor": "41-token",
+            "chars": 347
+          },
+          {
+            "title": "4.2 考核难题：通过/不通过？",
+            "anchor": "42",
+            "chars": 300
+          },
+          {
+            "title": "4.3 分数不重要，简历才是唯一的考试",
+            "anchor": "43",
+            "chars": 297
+          },
+          {
+            "title": "4.4 一个恐怖的思想实验",
+            "anchor": "44",
+            "chars": 188
+          }
+        ]
+      },
+      {
+        "title": "5. 认识大语言模型：一个概率分布",
+        "anchor": "5",
+        "chars": 1018,
+        "imgs": 0,
+        "h3": [
+          {
+            "title": "5.1 大语言模型就是概率分布",
+            "anchor": "51",
+            "chars": 423
+          },
+          {
+            "title": "5.2 第一次被大模型\"按在地上打\"",
+            "anchor": "52",
+            "chars": 399
+          },
+          {
+            "title": "5.3 从 Prompt Engineering 到\"一句话的事\"",
+            "anchor": "53-prompt-engineering",
+            "chars": 166
+          }
+        ]
+      },
+      {
+        "title": "6. 从模型到 Agent",
+        "anchor": "6-agent",
+        "chars": 564,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "7. Agent 入门：原则与第一课",
+        "anchor": "7-agent",
+        "chars": 1450,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "7.1 课堂演示：一个配置了 AGENTS.md 的 Agent",
+            "anchor": "71-agentsmd-agent",
+            "chars": 299
+          },
+          {
+            "title": "7.2 案例一：整套上课系统都是 AI 装的",
+            "anchor": "72-ai",
+            "chars": 416
+          },
+          {
+            "title": "7.3 案例二：平铺窗口管理器与\"从不看配置文件\"",
+            "anchor": "73",
+            "chars": 537
+          }
+        ]
+      },
+      {
+        "title": "8. 案例集：Agent 的日常操作",
+        "anchor": "8-agent",
+        "chars": 2156,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "8.1 终端配置：从\"一改就出错\"到\"情绪价值\"",
+            "anchor": "81",
+            "chars": 467
+          },
+          {
+            "title": "8.2 收发邮件、写草稿、管发票",
+            "anchor": "82",
+            "chars": 544
+          },
+          {
+            "title": "8.3 用 AI 读书、读论文",
+            "anchor": "83-ai",
+            "chars": 792
+          },
+          {
+            "title": "8.4 用 AI 看 B 站视频",
+            "anchor": "84-ai-b",
+            "chars": 278
+          }
+        ]
+      },
+      {
+        "title": "9. Skill 生态与个人知识飞轮",
+        "anchor": "9-skill",
+        "chars": 2141,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "9.1 10 倍、100 倍的差距",
+            "anchor": "91-10-100",
+            "chars": 242
+          },
+          {
+            "title": "9.2 课间插曲：Agent 修好了直播采集卡",
+            "anchor": "92-agent",
+            "chars": 225
+          },
+          {
+            "title": "9.3 白板 Agent + 一个 API Key",
+            "anchor": "93-agent-api-key",
+            "chars": 165
+          },
+          {
+            "title": "9.4 Skill：AI 时代的开源脚本",
+            "anchor": "94-skillai",
+            "chars": 284
+          },
+          {
+            "title": "9.5 Unix 哲学与生态临界点",
+            "anchor": "95-unix",
+            "chars": 228
+          },
+          {
+            "title": "9.6 个人知识飞轮",
+            "anchor": "96",
+            "chars": 686
+          },
+          {
+            "title": "9.7 让 AI 改进你的流程",
+            "anchor": "97-ai",
+            "chars": 280
+          }
+        ]
+      },
+      {
+        "title": "10. 浏览器自动化：DevTools 与填表实战",
+        "anchor": "10-devtools",
+        "chars": 1397,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "10.1 浏览器是软件工程的奇迹",
+            "anchor": "101",
+            "chars": 409
+          },
+          {
+            "title": "10.2 一个 2020 年的疯狂项目",
+            "anchor": "102-2020",
+            "chars": 275
+          },
+          {
+            "title": "10.3 实战：让 Agent 填写教学周历",
+            "anchor": "103-agent",
+            "chars": 465
+          },
+          {
+            "title": "10.4 CS 从业者视角：知道边界在哪里",
+            "anchor": "104-cs",
+            "chars": 210
+          }
+        ]
+      },
+      {
+        "title": "11. 统分流水线：CS 从业者知道边界在哪里",
+        "anchor": "11-cs",
+        "chars": 1115,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "12. 小软件工程产品：用二维码偷数据",
+        "anchor": "12",
+        "chars": 1108,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "12.1 需求来源：一次群聊",
+            "anchor": "121",
+            "chars": 225
+          },
+          {
+            "title": "12.2 二维码动画：合法地把数据\"看\"出去",
+            "anchor": "122",
+            "chars": 262
+          },
+          {
+            "title": "12.3 举一反三：更多隐蔽信道",
+            "anchor": "123",
+            "chars": 259
+          },
+          {
+            "title": "12.4 小结：普通人能做什么",
+            "anchor": "124",
+            "chars": 279
+          }
+        ]
+      },
+      {
+        "title": "13. 三个空间与 Gap：生成式软件工程的核心",
+        "anchor": "13-gap",
+        "chars": 1946,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "13.1 产品是系统性工程",
+            "anchor": "131",
+            "chars": 231
+          },
+          {
+            "title": "13.2 教务系统：一个活的反面教材",
+            "anchor": "132",
+            "chars": 278
+          },
+          {
+            "title": "13.3 三个空间",
+            "anchor": "133",
+            "chars": 754
+          },
+          {
+            "title": "13.4 经典梗图与\"模型在猜\"",
+            "anchor": "134",
+            "chars": 415
+          },
+          {
+            "title": "13.5 学习路径的倒转",
+            "anchor": "135",
+            "chars": 231
+          }
+        ]
+      },
+      {
+        "title": "14. 对照实验：AI 为什么写出 AI Slop",
+        "anchor": "14-ai-ai-slop",
+        "chars": 1713,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "14.1 一个非常明确的需求",
+            "anchor": "141",
+            "chars": 85
+          },
+          {
+            "title": "14.2 GPT-5.6 的第一反应：把问题扩大",
+            "anchor": "142-gpt-56",
+            "chars": 206
+          },
+          {
+            "title": "14.3 受控实验：GLM-5.3 的 25 分钟与 6 小时",
+            "anchor": "143-glm-53-25-6",
+            "chars": 566
+          },
+          {
+            "title": "14.4 AI Slop 与\"正确的做法\"",
+            "anchor": "144-ai-slop",
+            "chars": 754
+          }
+        ]
+      },
+      {
+        "title": "15. 大模型时代，软件工程的定义没有变",
+        "anchor": "15",
+        "chars": 1700,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "15.1 人月神话与焦油坑",
+            "anchor": "151",
+            "chars": 367
+          },
+          {
+            "title": "15.2 软件工程研究什么",
+            "anchor": "152",
+            "chars": 409
+          },
+          {
+            "title": "15.3 教育体系的问题",
+            "anchor": "153",
+            "chars": 364
+          },
+          {
+            "title": "15.4 失败的定义没有变",
+            "anchor": "154",
+            "chars": 524
+          }
+        ]
+      },
+      {
+        "title": "16. 结语：古法编程已死，软件工程未死",
+        "anchor": "16",
+        "chars": 418,
+        "imgs": 1,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 开场：站在历史的交叉路口",
+          "2. AI 时代的焦虑：这门课为什么存在",
+          "3. 课程怎么上：把教学当成一场演出",
+          "4. 课程政策：Token、考核与简历",
+          "5. 认识大语言模型：一个概率分布",
+          "6. 从模型到 Agent"
+        ],
+        "chars": 5258
+      },
+      {
+        "segs": [
+          "7. Agent 入门：原则与第一课",
+          "8. 案例集：Agent 的日常操作",
+          "9. Skill 生态与个人知识飞轮"
+        ],
+        "chars": 5747
+      },
+      {
+        "segs": [
+          "10. 浏览器自动化：DevTools 与填表实战",
+          "11. 统分流水线：CS 从业者知道边界在哪里",
+          "12. 小软件工程产品：用二维码偷数据",
+          "13. 三个空间与 Gap：生成式软件工程的核心"
+        ],
+        "chars": 5566
+      },
+      {
+        "segs": [
+          "14. 对照实验：AI 为什么写出 AI Slop",
+          "15. 大模型时代，软件工程的定义没有变",
+          "16. 结语：古法编程已死，软件工程未死"
+        ],
+        "chars": 3831
+      }
+    ]
+  },
+  {
+    "num": "02",
+    "title": "提示词工程",
+    "totalChars": 14500,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 234,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "前言",
+        "anchor": "_2",
+        "chars": 380,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_3",
+        "chars": 149,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "第一章 重新认识提示词：Agent 上下文的完整构成",
+        "anchor": "agent",
+        "chars": 1782,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "1.1 提示词是与机器沟通的唯一接口",
+            "anchor": "11",
+            "chars": 223
+          },
+          {
+            "title": "1.2 上下文 ≠ 对话框里的那句话",
+            "anchor": "12",
+            "chars": 804
+          },
+          {
+            "title": "1.3 实践：让 Agent 解剖自己的上下文",
+            "anchor": "13-agent",
+            "chars": 475
+          },
+          {
+            "title": "1.4 费曼学习法的 AI 版本",
+            "anchor": "14-ai",
+            "chars": 254
+          }
+        ]
+      },
+      {
+        "title": "第二章 不再害怕复杂系统：用 Agent 解剖真实软件",
+        "anchor": "agent_1",
+        "chars": 1506,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "2.1 现代软件工程的新常态",
+            "anchor": "21",
+            "chars": 554
+          },
+          {
+            "title": "2.2 案例复盘：Codex 的命令风险分级",
+            "anchor": "22-codex",
+            "chars": 672
+          },
+          {
+            "title": "2.3 顺带一提：把 IDE 配置正确",
+            "anchor": "23-ide",
+            "chars": 253
+          }
+        ]
+      },
+      {
+        "title": "第三章 写一个好的上下文：意图、规格与漂移控制",
+        "anchor": "_4",
+        "chars": 2040,
+        "imgs": 6,
+        "h3": [
+          {
+            "title": "3.1 软件工程的老大难问题",
+            "anchor": "31",
+            "chars": 357
+          },
+          {
+            "title": "3.2 可验证性是第一原则",
+            "anchor": "32",
+            "chars": 439
+          },
+          {
+            "title": "3.3 \"一句话生成极品飞车\"：模糊约束无法被补全",
+            "anchor": "33",
+            "chars": 546
+          },
+          {
+            "title": "3.4 去除\"AI 味\"：个人主页案例",
+            "anchor": "34-ai",
+            "chars": 675
+          }
+        ]
+      },
+      {
+        "title": "第四章 使模型遵循指令：从工作机制谈起",
+        "anchor": "_5",
+        "chars": 2169,
+        "imgs": 5,
+        "h3": [
+          {
+            "title": "4.1 有限计算与图灵机的纸带",
+            "anchor": "41",
+            "chars": 593
+          },
+          {
+            "title": "4.2 强化学习：从\"舔狗\"到\"做题家\"",
+            "anchor": "42",
+            "chars": 466
+          },
+          {
+            "title": "4.3 指令遵循能力实测：三道\"无理取闹\"的题",
+            "anchor": "43",
+            "chars": 649
+          },
+          {
+            "title": "4.4 结论：写 Prompt 最重要的是 Verifier",
+            "anchor": "44-prompt-verifier",
+            "chars": 375
+          }
+        ]
+      },
+      {
+        "title": "第五章 注意力机制视角下的上下文工程",
+        "anchor": "_6",
+        "chars": 1612,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "5.1 每个 token 只注意它需要注意的东西",
+            "anchor": "51-token",
+            "chars": 682
+          },
+          {
+            "title": "5.2 从\"你是一个专家\"到\"把 Verifier 写清楚\"",
+            "anchor": "52-verifier",
+            "chars": 331
+          },
+          {
+            "title": "5.3 有趣的副作用：\"白色背景（不要半透明效果）\"",
+            "anchor": "53",
+            "chars": 318
+          },
+          {
+            "title": "5.4 规则注入的 Trade-off：agents.md 与 Skills",
+            "anchor": "54-trade-offagentsmd-skills",
+            "chars": 263
+          }
+        ]
+      },
+      {
+        "title": "第六章 上下文污染实战：用 AI 读论文",
+        "anchor": "ai",
+        "chars": 2550,
+        "imgs": 5,
+        "h3": [
+          {
+            "title": "6.1 一个干净的实验环境",
+            "anchor": "61",
+            "chars": 167
+          },
+          {
+            "title": "6.2 为什么\"直接总结\"是错的",
+            "anchor": "62",
+            "chars": 308
+          },
+          {
+            "title": "6.3 解法：先对齐（Grounding），再推理",
+            "anchor": "63-grounding",
+            "chars": 817
+          },
+          {
+            "title": "6.4 审稿人的立场：逻辑链条断开才拒稿",
+            "anchor": "64",
+            "chars": 315
+          },
+          {
+            "title": "6.5 学术发表体系正在崩溃",
+            "anchor": "65",
+            "chars": 270
+          },
+          {
+            "title": "6.6 学习的本质：扩展世界的边界",
+            "anchor": "66",
+            "chars": 653
+          }
+        ]
+      },
+      {
+        "title": "第七章 更长程任务的建议",
+        "anchor": "_7",
+        "chars": 3935,
+        "imgs": 7,
+        "h3": [
+          {
+            "title": "7.1 什么是长程任务",
+            "anchor": "71",
+            "chars": 269
+          },
+          {
+            "title": "7.2 一个悖论：从零到一容易，维护翻车，大型系统却游刃有余",
+            "anchor": "72",
+            "chars": 628
+          },
+          {
+            "title": "7.3 一个研究设想：把人类最好的设计经验注入上下文",
+            "anchor": "73",
+            "chars": 439
+          },
+          {
+            "title": "7.4 本讲的核心观点",
+            "anchor": "74",
+            "chars": 283
+          },
+          {
+            "title": "7.5 案例：Reward Hacking 的研究项目",
+            "anchor": "75-reward-hacking",
+            "chars": 564
+          },
+          {
+            "title": "7.6 你的精力应该放在哪里",
+            "anchor": "76",
+            "chars": 362
+          },
+          {
+            "title": "7.7 指令遵循的衰减规律",
+            "anchor": "77",
+            "chars": 159
+          },
+          {
+            "title": "7.8 长程开放问题：用算力换智力",
+            "anchor": "78",
+            "chars": 773
+          },
+          {
+            "title": "7.9 结语：世界很大，人很小",
+            "anchor": "79",
+            "chars": 433
+          }
+        ]
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "前言",
+          "目录",
+          "第一章 重新认识提示词：Agent 上下文的完整构成",
+          "第二章 不再害怕复杂系统：用 Agent 解剖真实软件"
+        ],
+        "chars": 4051
+      },
+      {
+        "segs": [
+          "第三章 写一个好的上下文：意图、规格与漂移控制",
+          "第四章 使模型遵循指令：从工作机制谈起",
+          "第五章 注意力机制视角下的上下文工程"
+        ],
+        "chars": 5821
+      },
+      {
+        "segs": [
+          "第六章 上下文污染实战：用 AI 读论文",
+          "第七章 更长程任务的建议"
+        ],
+        "chars": 6485
+      }
+    ]
+  },
+  {
+    "num": "03",
+    "title": "软件仓库管理",
+    "totalChars": 26914,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 325,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_1",
+        "chars": 544,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 开场：GPT-6 发布了，但品位还没学会",
+        "anchor": "1-gpt-6",
+        "chars": 1400,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "1.1 空间感知解锁了什么",
+            "anchor": "11",
+            "chars": 485
+          }
+        ]
+      },
+      {
+        "title": "2. AI 时代还要不要学操作系统和数据库",
+        "anchor": "2-ai",
+        "chars": 565,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "3. 一个软件工程项目从哪里开始",
+        "anchor": "3",
+        "chars": 982,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "4. 什么是软件：需求在信息世界的投影",
+        "anchor": "4",
+        "chars": 382,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "5. Git 之前：U 盘、压缩包与邮件",
+        "anchor": "5-git-u",
+        "chars": 870,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "6. 惊人的注意力：从 GitHub 上学会品位",
+        "anchor": "6-github",
+        "chars": 2242,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "6.1 别把自己强化学习成“只听老师话的 AI”",
+            "anchor": "61-ai",
+            "chars": 457
+          },
+          {
+            "title": "6.2 路牌与 UI 设计：从对比中学到的 lesson",
+            "anchor": "62-ui-lesson",
+            "chars": 536
+          },
+          {
+            "title": "6.3 为什么“上课耽误学习”是真实存在的",
+            "anchor": "63",
+            "chars": 291
+          },
+          {
+            "title": "6.4 Virtual Implementation：一种适用于任何课程的学习方法",
+            "anchor": "64-virtual-implementation",
+            "chars": 722
+          }
+        ]
+      },
+      {
+        "title": "7. 从需求推导出版本控制：你也能发明 Git",
+        "anchor": "7-git",
+        "chars": 1619,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "7.1 推免面试里的三个 Git 问题",
+            "anchor": "71-git",
+            "chars": 1428
+          }
+        ]
+      },
+      {
+        "title": "8. Git 简史与它的 First Principle",
+        "anchor": "8-git-first-principle",
+        "chars": 1873,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "8.1 SVN：一个高效却走错路的实现",
+            "anchor": "81-svn",
+            "chars": 362
+          },
+          {
+            "title": "8.2 Linux、邮件列表与 BitKeeper",
+            "anchor": "82-linux-bitkeeper",
+            "chars": 619
+          }
+        ]
+      },
+      {
+        "title": "9. Git 上手四件套：init / add / status / commit",
+        "anchor": "9-git-init-add-status-commit",
+        "chars": 859,
+        "imgs": 3,
+        "h3": []
+      },
+      {
+        "title": "10. Commit Message 是项目的历史轨迹",
+        "anchor": "10-commit-message",
+        "chars": 628,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "11. 空提交与 tag：finalize 一个版本",
+        "anchor": "11-tagfinalize",
+        "chars": 1154,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "12. git add . 的代价：什么不该进版本库",
+        "anchor": "12-git-add",
+        "chars": 1304,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "13. 让 AI 当代码审查员：从批评到重写历史",
+        "anchor": "13-ai",
+        "chars": 2183,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "13.1 Agent Native：git status 已经是古代手艺了",
+            "anchor": "131-agent-nativegit-status",
+            "chars": 255
+          },
+          {
+            "title": "13.2 一次演示：提交一个编译不过的代码",
+            "anchor": "132",
+            "chars": 570
+          },
+          {
+            "title": "13.3 bisect：在提交历史上做二分查找",
+            "anchor": "133-bisect",
+            "chars": 920
+          }
+        ]
+      },
+      {
+        "title": "14. 高血压时刻：dist、log、.DS_Store 与活着的 API Key",
+        "anchor": "14-distlogds_store-api-key",
+        "chars": 764,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "15. Hook：把规范固化成自动检查",
+        "anchor": "15-hook",
+        "chars": 755,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "16. Git 的底层数据结构：blob / tree / commit",
+        "anchor": "16-git-blob-tree-commit",
+        "chars": 1180,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "17. Vibe Coding 一个 Git 仓库可视化工具",
+        "anchor": "17-vibe-coding-git",
+        "chars": 1496,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "17.1 现场演示：从真实字节读出 blob 与 tree",
+            "anchor": "171-blob-tree",
+            "chars": 789
+          }
+        ]
+      },
+      {
+        "title": "18. 可视化分支、冲突与合并",
+        "anchor": "18",
+        "chars": 941,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "18.1 分支就是指针，HEAD 是指向指针的指针",
+            "anchor": "181-head",
+            "chars": 281
+          },
+          {
+            "title": "18.2 merge conflict 的现场",
+            "anchor": "182-merge-conflict",
+            "chars": 563
+          }
+        ]
+      },
+      {
+        "title": "19. 把 Python 教给小学生：架构自己把关，其余外包给 AI",
+        "anchor": "19-python-ai",
+        "chars": 2088,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "19.1 第一节课：Python 很好玩",
+            "anchor": "191-python",
+            "chars": 916
+          },
+          {
+            "title": "19.2 今天真正有价值的品质",
+            "anchor": "192",
+            "chars": 587
+          }
+        ]
+      },
+      {
+        "title": "20. 工程细节：Conventional Commits 与中英文空格",
+        "anchor": "20-conventional-commits",
+        "chars": 917,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "21. Commit Often, Perfect Later：小步提交的工程理由",
+        "anchor": "21-commit-often-perfect-later",
+        "chars": 1295,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "21.1 gh 与 glab：Git 之外的那些东西",
+            "anchor": "211-gh-glabgit",
+            "chars": 604
+          }
+        ]
+      },
+      {
+        "title": "22. 总结：Git 是用 Atomic Change 推进的快照",
+        "anchor": "22-git-atomic-change",
+        "chars": 1357,
+        "imgs": 0,
+        "h3": [
+          {
+            "title": "22.1 Linear History：一个当下的选择",
+            "anchor": "221-linear-history",
+            "chars": 798
+          }
+        ]
+      },
+      {
+        "title": "23. 附：讲者自己的多 Agent 工作流",
+        "anchor": "23-agent",
+        "chars": 1463,
+        "imgs": 2,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 开场：GPT-6 发布了，但品位还没学会",
+          "2. AI 时代还要不要学操作系统和数据库",
+          "3. 一个软件工程项目从哪里开始",
+          "4. 什么是软件：需求在信息世界的投影",
+          "5. Git 之前：U 盘、压缩包与邮件"
+        ],
+        "chars": 5068
+      },
+      {
+        "segs": [
+          "6. 惊人的注意力：从 GitHub 上学会品位",
+          "7. 从需求推导出版本控制：你也能发明 Git",
+          "8. Git 简史与它的 First Principle"
+        ],
+        "chars": 5734
+      },
+      {
+        "segs": [
+          "9. Git 上手四件套：init / add / status / commit",
+          "10. Commit Message 是项目的历史轨迹",
+          "11. 空提交与 tag：finalize 一个版本",
+          "12. git add . 的代价：什么不该进版本库"
+        ],
+        "chars": 3945
+      },
+      {
+        "segs": [
+          "13. 让 AI 当代码审查员：从批评到重写历史",
+          "14. 高血压时刻：dist、log、.DS_Store 与活着的 API Key",
+          "15. Hook：把规范固化成自动检查",
+          "16. Git 的底层数据结构：blob / tree / commit"
+        ],
+        "chars": 4882
+      },
+      {
+        "segs": [
+          "17. Vibe Coding 一个 Git 仓库可视化工具",
+          "18. 可视化分支、冲突与合并",
+          "19. 把 Python 教给小学生：架构自己把关，其余外包给 AI",
+          "20. 工程细节：Conventional Commits 与中英文空格"
+        ],
+        "chars": 5442
+      },
+      {
+        "segs": [
+          "21. Commit Often, Perfect Later：小步提交的工程理由",
+          "22. 总结：Git 是用 Atomic Change 推进的快照",
+          "23. 附：讲者自己的多 Agent 工作流"
+        ],
+        "chars": 4115
+      }
+    ]
+  },
+  {
+    "num": "04",
+    "title": "软件仓库管理 (2)",
+    "totalChars": 29554,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 308,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_1",
+        "chars": 574,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 开场：Lab 1「会成长的个人助手」",
+        "anchor": "1-lab-1",
+        "chars": 1340,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "1.1 需求示例：每个人都需要的那个助手",
+            "anchor": "11",
+            "chars": 613
+          },
+          {
+            "title": "1.2 为什么要布置这样的实验：让你亲自踩一次焦油坑",
+            "anchor": "12",
+            "chars": 463
+          }
+        ]
+      },
+      {
+        "title": "2. 回顾：项目是文件的集合，intent → spec → implementation",
+        "anchor": "2-intent-spec-implementation",
+        "chars": 930,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "3. 文件系统的历史包袱与技术债",
+        "anchor": "3",
+        "chars": 813,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "4. Traceability 与 repo.db：软件应该是一个有环的图",
+        "anchor": "4-traceability-repodb",
+        "chars": 1281,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "4.1 把软件变成对象与关系：一个有 cycle 的 graph",
+            "anchor": "41-cycle-graph",
+            "chars": 834
+          }
+        ]
+      },
+      {
+        "title": "5. content as code：为\"这一小步\"生成一个 VIEW",
+        "anchor": "5-content-as-code-view",
+        "chars": 1317,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "5.1 从 V0 到 V1：看板、修改、再落回 repo.db",
+            "anchor": "51-v0-v1-repodb",
+            "chars": 265
+          }
+        ]
+      },
+      {
+        "title": "6. 再也不看代码？以及为此焦虑的人",
+        "anchor": "6",
+        "chars": 601,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "7. 一条评论：contributing.md、新人类与斩杀线",
+        "anchor": "7-contributingmd",
+        "chars": 1021,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "7.1 新人类与旧人类之间的 gap",
+            "anchor": "71-gap",
+            "chars": 464
+          }
+        ]
+      },
+      {
+        "title": "8. Git 回顾：merge 的作者权困境与 rebase 的代价",
+        "anchor": "8-git-merge-rebase",
+        "chars": 1804,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "8.1 rebase 做了什么，以及它的风险",
+            "anchor": "81-rebase",
+            "chars": 1372
+          }
+        ]
+      },
+      {
+        "title": "9. jj（Jujutsu）：把 change 变成 first-class citizen",
+        "anchor": "9-jjjujutsu-change-first-class-citizen",
+        "chars": 1398,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "9.1 没有 staging area：hello.c 改到一半，导师来电话了",
+            "anchor": "91-staging-areahelloc",
+            "chars": 477
+          },
+          {
+            "title": "9.2 jj 的做法：每改一个字节，立即提交并抹掉上一次",
+            "anchor": "92-jj",
+            "chars": 384
+          }
+        ]
+      },
+      {
+        "title": "10. 肌肉记忆与学习顺序：直接记住最正确的设计",
+        "anchor": "10",
+        "chars": 965,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "11. 人是单线程的：VCS 的隐藏假设",
+        "anchor": "11-vcs",
+        "chars": 1004,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "12. 提交的速度：从 10 分钟到秒级",
+        "anchor": "12-10",
+        "chars": 1170,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "13. 一个 agent 一个容器：tmux 多 agent 与监工范式",
+        "anchor": "13-agent-tmux-agent",
+        "chars": 1529,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "13.1 现场演示：两个 tmux session，master 与 slave",
+            "anchor": "131-tmux-sessionmaster-slave",
+            "chars": 1123
+          }
+        ]
+      },
+      {
+        "title": "14. git worktree：更轻量的并行协作",
+        "anchor": "14-git-worktree",
+        "chars": 1132,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "14.1 worktree 的原理：.git 可以是一个文本文件",
+            "anchor": "141-worktree-git",
+            "chars": 757
+          }
+        ]
+      },
+      {
+        "title": "15. 告别 blame：agent 是你的克隆体",
+        "anchor": "15-blameagent",
+        "chars": 1545,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "16. 乐观 vs 悲观：用事务与锁重设计并发控制",
+        "anchor": "16-vs",
+        "chars": 3137,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "16.1 git 是乐观并发控制",
+            "anchor": "161-git",
+            "chars": 587
+          },
+          {
+            "title": "16.2 一把大锁保平安：悲观锁的版本控制",
+            "anchor": "162",
+            "chars": 1968
+          }
+        ]
+      },
+      {
+        "title": "17. 版本控制是工具，团队管理才是真正的困难",
+        "anchor": "17",
+        "chars": 1263,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "18. 受限汉诺塔与挣钱的 playground",
+        "anchor": "18-playground",
+        "chars": 1577,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "18.1 增值服务：AI 助教与开始燃烧的 DeepSeek token",
+            "anchor": "181-ai-deepseek-token",
+            "chars": 790
+          }
+        ]
+      },
+      {
+        "title": "19. GPT 的正统设计 vs 我的设计：先 git commit，再谈数据库",
+        "anchor": "19-gpt-vs-git-commit",
+        "chars": 957,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "20. 现场实验：把 lab 需求直接丢给 agent",
+        "anchor": "20-lab-agent",
+        "chars": 753,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "21. prompt 的舔狗：过度遵循与 intent 的 gap",
+        "anchor": "21-prompt-intent-gap",
+        "chars": 1622,
+        "imgs": 4,
+        "h3": []
+      },
+      {
+        "title": "22. MVP 与以不变应万变",
+        "anchor": "22-mvp",
+        "chars": 891,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "23. 复盘 agent 的产出：早期的 prompt 决定项目的走向",
+        "anchor": "23-agent-prompt",
+        "chars": 2469,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "23.1 讲者自己的邮件 agent：云盘同步 + 多级流水线",
+            "anchor": "231-agent",
+            "chars": 985
+          }
+        ]
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 开场：Lab 1「会成长的个人助手」",
+          "2. 回顾：项目是文件的集合，intent → spec → implementation",
+          "3. 文件系统的历史包袱与技术债",
+          "4. Traceability 与 repo.db：软件应该是一个有环的图"
+        ],
+        "chars": 5246
+      },
+      {
+        "segs": [
+          "5. content as code：为\"这一小步\"生成一个 VIEW",
+          "6. 再也不看代码？以及为此焦虑的人",
+          "7. 一条评论：contributing.md、新人类与斩杀线",
+          "8. Git 回顾：merge 的作者权困境与 rebase 的代价"
+        ],
+        "chars": 4743
+      },
+      {
+        "segs": [
+          "9. jj（Jujutsu）：把 change 变成 first-class citizen",
+          "10. 肌肉记忆与学习顺序：直接记住最正确的设计",
+          "11. 人是单线程的：VCS 的隐藏假设",
+          "12. 提交的速度：从 10 分钟到秒级"
+        ],
+        "chars": 4537
+      },
+      {
+        "segs": [
+          "13. 一个 agent 一个容器：tmux 多 agent 与监工范式",
+          "14. git worktree：更轻量的并行协作",
+          "15. 告别 blame：agent 是你的克隆体"
+        ],
+        "chars": 4206
+      },
+      {
+        "segs": [
+          "16. 乐观 vs 悲观：用事务与锁重设计并发控制",
+          "17. 版本控制是工具，团队管理才是真正的困难",
+          "18. 受限汉诺塔与挣钱的 playground"
+        ],
+        "chars": 5977
+      },
+      {
+        "segs": [
+          "19. GPT 的正统设计 vs 我的设计：先 git commit，再谈数据库",
+          "20. 现场实验：把 lab 需求直接丢给 agent",
+          "21. prompt 的舔狗：过度遵循与 intent 的 gap",
+          "22. MVP 与以不变应万变"
+        ],
+        "chars": 4223
+      },
+      {
+        "segs": [
+          "23. 复盘 agent 的产出：早期的 prompt 决定项目的走向"
+        ],
+        "chars": 2469
+      }
+    ]
+  },
+  {
+    "num": "05",
+    "title": "软件工程的来龙去脉",
+    "totalChars": 32039,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 358,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_1",
+        "chars": 984,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 开场：正式进入软件工程",
+        "anchor": "1",
+        "chars": 193,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "2. Jev 与 System One：百毫秒级实时决策打开的赛道",
+        "anchor": "2-jev-system-one",
+        "chars": 869,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "2.1 它可能是什么架构",
+            "anchor": "21",
+            "chars": 280
+          },
+          {
+            "title": "2.2 System One：真正人类意义上的实时决策",
+            "anchor": "22-system-one",
+            "chars": 497
+          }
+        ]
+      },
+      {
+        "title": "3. 被压缩的时间轴：从 1956 到 GPT-6",
+        "anchor": "3-1956-gpt-6",
+        "chars": 603,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "4. Noam Brown：模型现在的短板是\"品味\"",
+        "anchor": "4-noam-brown",
+        "chars": 708,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "4.1 可验证与不可验证的边界",
+            "anchor": "41",
+            "chars": 261
+          }
+        ]
+      },
+      {
+        "title": "5. 数据分布工程：scaling law 的第二个维度",
+        "anchor": "5-scaling-law",
+        "chars": 1343,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "5.1 第一个维度：更多的数据 → 更好的基模",
+            "anchor": "51",
+            "chars": 123
+          },
+          {
+            "title": "5.2 第二个维度：加一个新领域 → 所有任务都变好",
+            "anchor": "52",
+            "chars": 621
+          },
+          {
+            "title": "5.3 飞轮：架构不重要，算法不重要",
+            "anchor": "53",
+            "chars": 204
+          }
+        ]
+      },
+      {
+        "title": "6. RSI 飞轮、学术界的黄昏与\"斩杀线\"",
+        "anchor": "6-rsi",
+        "chars": 1355,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "6.1 blog post 就够了：RSI 的闭环",
+            "anchor": "61-blog-post-rsi",
+            "chars": 434
+          },
+          {
+            "title": "6.2 学术体系的对照：随机 idea 与 peer review",
+            "anchor": "62-idea-peer-review",
+            "chars": 326
+          },
+          {
+            "title": "6.3 斩杀线：survival of the fittest",
+            "anchor": "63-survival-of-the-fittest",
+            "chars": 355
+          }
+        ]
+      },
+      {
+        "title": "7. intent → spec → implementation：软件就是这三者之间的 gap",
+        "anchor": "7-intent-spec-implementation-gap",
+        "chars": 299,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "8. MVP：用最少的实现去补齐 gap",
+        "anchor": "8-mvp-gap",
+        "chars": 356,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "9. 一个晚上的 AI slop：把打印机和扫描仪抽象成 self-service",
+        "anchor": "9-ai-slop-self-service",
+        "chars": 1309,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "9.1 这就是一堂操作系统课",
+            "anchor": "91",
+            "chars": 804
+          },
+          {
+            "title": "9.2 你看到的是：AI 出现以后",
+            "anchor": "92-ai",
+            "chars": 236
+          }
+        ]
+      },
+      {
+        "title": "10. 非标设备的驱动：让 AI 自己 probe 参数",
+        "anchor": "10-ai-probe",
+        "chars": 743,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "10.1 关键在于：我只问它要一个\"可验收的结果\"",
+            "anchor": "101",
+            "chars": 244
+          }
+        ]
+      },
+      {
+        "title": "11. 软件公司的消亡：app 沦为一个接口",
+        "anchor": "11-app",
+        "chars": 1093,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "11.1 一台标签打印机背后的产业链",
+            "anchor": "111",
+            "chars": 278
+          }
+        ]
+      },
+      {
+        "title": "12. 下一个实验预告：让 assistant 驱动物理设备",
+        "anchor": "12-assistant",
+        "chars": 643,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "13. 1960 年代：硬件贵、码农贵、客户不知道自己要什么",
+        "anchor": "13-1960",
+        "chars": 1167,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "13.1 码农为什么也很贵",
+            "anchor": "131",
+            "chars": 202
+          },
+          {
+            "title": "13.2 高智商人群缺的那块软技能",
+            "anchor": "132",
+            "chars": 351
+          },
+          {
+            "title": "13.3 那时的客户，也不知道计算机能做什么",
+            "anchor": "133",
+            "chars": 233
+          }
+        ]
+      },
+      {
+        "title": "14. 1968 年的遐想：Boys' Life 与\"未来的学校\"",
+        "anchor": "14-1968-boys-life",
+        "chars": 600,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "14.1 插话：这份 slides 是怎么来的",
+            "anchor": "141-slides",
+            "chars": 213
+          }
+        ]
+      },
+      {
+        "title": "15. 软件为什么难：需求是拍脑袋想出来的",
+        "anchor": "15",
+        "chars": 522,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "16. 软件危机：进度、成本、质量一起失控",
+        "anchor": "16",
+        "chars": 138,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "17. Go To Statement Considered Harmful（1968）",
+        "anchor": "17-go-to-statement-considered-harmful1968",
+        "chars": 969,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "17.1 一句\"暴论\"，和一个不绝对的道理",
+            "anchor": "171",
+            "chars": 278
+          }
+        ]
+      },
+      {
+        "title": "18. The Humble Programmer（1972）：nicely factored solutions",
+        "anchor": "18-the-humble-programmer1972nicely-factored-solutions",
+        "chars": 639,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "18.1 为什么会有软件危机",
+            "anchor": "181",
+            "chars": 177
+          },
+          {
+            "title": "18.2 nicely factored solutions",
+            "anchor": "182-nicely-factored-solutions",
+            "chars": 277
+          }
+        ]
+      },
+      {
+        "title": "19. 软件工程的诞生：NATO 1968 与 Margaret Hamilton",
+        "anchor": "19-nato-1968-margaret-hamilton",
+        "chars": 314,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "20. The never going to happen can happen：防御性编程的起点",
+        "anchor": "20-the-never-going-to-happen-can-happen",
+        "chars": 931,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "20.1 阿波罗 11 号：警报响起时，下降仍在继续",
+            "anchor": "201-11",
+            "chars": 259
+          },
+          {
+            "title": "20.2 OJ 的隐藏假设：题目是对的",
+            "anchor": "202-oj",
+            "chars": 270
+          }
+        ]
+      },
+      {
+        "title": "21. IEEE 的定义：把个人英雄主义变成 checklist",
+        "anchor": "21-ieee-checklist",
+        "chars": 958,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "21.1 接到任务之后：为什么必须先划分任务",
+            "anchor": "211",
+            "chars": 333
+          }
+        ]
+      },
+      {
+        "title": "22. Royce 1970：瀑布模型的出处，其实是在批判瀑布模型",
+        "anchor": "22-royce-1970",
+        "chars": 887,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "22.1 你们一定见过这张图",
+            "anchor": "221",
+            "chars": 179
+          },
+          {
+            "title": "22.2 讲者的读文章方式：让 agent\"入库这个 paper\"",
+            "anchor": "222-agent-paper",
+            "chars": 244
+          },
+          {
+            "title": "22.3 最有意思的是：这篇文章是在批判瀑布模型",
+            "anchor": "223",
+            "chars": 155
+          }
+        ]
+      },
+      {
+        "title": "23. 瀑布为什么会失败：测试是链条上第一个物理事件",
+        "anchor": "23",
+        "chars": 1250,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "23.1 first principle：在测试之前，程序是不能运行的",
+            "anchor": "231-first-principle",
+            "chars": 860
+          }
+        ]
+      },
+      {
+        "title": "24. Do it twice 与 pilot system：1970 年版的 MVP",
+        "anchor": "24-do-it-twice-pilot-system1970-mvp",
+        "chars": 512,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "25. 用 AI 读一手资料：知识的有损压缩不再必要",
+        "anchor": "25-ai",
+        "chars": 1342,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "25.1 每个人都可以阅读一手的信息",
+            "anchor": "251",
+            "chars": 161
+          },
+          {
+            "title": "25.2 教科书是一种有损压缩",
+            "anchor": "252",
+            "chars": 291
+          },
+          {
+            "title": "25.3 但今天这些也都不需要了",
+            "anchor": "253",
+            "chars": 413
+          },
+          {
+            "title": "25.4 现场演示：追问\"误读的链条\"",
+            "anchor": "254",
+            "chars": 311
+          }
+        ]
+      },
+      {
+        "title": "26. 用今天的实践回读 Royce：TDD、敏捷与 data dependency",
+        "anchor": "26-roycetdd-data-dependency",
+        "chars": 3867,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "26.1 用 TDD 理解：缺陷发现得越晚，返工代价越大",
+            "anchor": "261-tdd",
+            "chars": 440
+          },
+          {
+            "title": "26.2 为什么经典值得读",
+            "anchor": "262",
+            "chars": 326
+          },
+          {
+            "title": "26.3 用敏捷理解：doing it infinite many times",
+            "anchor": "263-doing-it-infinite-many-times",
+            "chars": 347
+          },
+          {
+            "title": "26.4 关于 AI 的焦虑：至少今天，能理解 AI 的人能活下来",
+            "anchor": "264-ai-ai",
+            "chars": 303
+          },
+          {
+            "title": "26.5 讲者自己的读法：把 Royce 的模型看成 data dependency graph",
+            "anchor": "265-royce-data-dependency-graph",
+            "chars": 1259
+          },
+          {
+            "title": "26.6 于是 MVP 就来了：BFS 换成 DFS",
+            "anchor": "266-mvp-bfs-dfs",
+            "chars": 666
+          },
+          {
+            "title": "26.7 瀑布模型里其实是有 insight 的",
+            "anchor": "267-insight",
+            "chars": 355
+          }
+        ]
+      },
+      {
+        "title": "27. 软件工程变成了什么：为每个阶段创建方法与工具",
+        "anchor": "27",
+        "chars": 1226,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "27.1 checklist：一个\"有人文关怀\"的工具",
+            "anchor": "271-checklist",
+            "chars": 398
+          },
+          {
+            "title": "27.2 有了代码以后：自动测试与 bad smell",
+            "anchor": "272-bad-smell",
+            "chars": 317
+          },
+          {
+            "title": "27.3 深度与广度：读研究生的时候别忘了看树林",
+            "anchor": "273",
+            "chars": 285
+          }
+        ]
+      },
+      {
+        "title": "28. 语言的阶梯：从 checklist 到 DSL 再到编程语言",
+        "anchor": "28-checklist-dsl",
+        "chars": 1419,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "28.1 文档的最大缺点：人会幻觉，人对不齐",
+            "anchor": "281",
+            "chars": 181
+          },
+          {
+            "title": "28.2 于是需要一种\"介于自然语言和编程语言之间\"的设计语言",
+            "anchor": "282",
+            "chars": 769
+          }
+        ]
+      },
+      {
+        "title": "29. 学习顺序：bottom-up 还是 product-first",
+        "anchor": "29-bottom-up-product-first",
+        "chars": 421,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "30. 质量保障的谱系：QuickCheck、traceability 与\"2500 个码农\"",
+        "anchor": "30-quickchecktraceability-2500",
+        "chars": 1842,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "30.1 checklist 与决策表：nonsense 被赋予了语义",
+            "anchor": "301-checklist-nonsense",
+            "chars": 337
+          },
+          {
+            "title": "30.2 QuickCheck：让人描述性质，由工具生成输入",
+            "anchor": "302-quickcheck",
+            "chars": 478
+          },
+          {
+            "title": "30.3 traceability：把 data dependency graph 显式地建出来",
+            "anchor": "303-traceability-data-dependency-graph",
+            "chars": 451
+          },
+          {
+            "title": "30.4 它也是没办法：人的能力是有限的",
+            "anchor": "304",
+            "chars": 242
+          },
+          {
+            "title": "30.5 所以每个人都当产品经理：你手上有 2500 个码农",
+            "anchor": "305-2500",
+            "chars": 239
+          }
+        ]
+      },
+      {
+        "title": "31. Design by contract：Eiffel 与\"编译即证明\"的预言",
+        "anchor": "31-design-by-contracteiffel",
+        "chars": 1950,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "31.1 Eiffel（约 1986）：把 Hoare 三元组写进代码",
+            "anchor": "311-eiffel-1986-hoare",
+            "chars": 923
+          },
+          {
+            "title": "31.2 这么多年软工人做的事，就是在 spec 上面横跳",
+            "anchor": "312-spec",
+            "chars": 163
+          },
+          {
+            "title": "31.3 LLM 来了：剩下的只有 gap",
+            "anchor": "313-llm-gap",
+            "chars": 302
+          },
+          {
+            "title": "31.4 讲者的\"30 年预言\"，可能只需要 10 到 15 年",
+            "anchor": "314-30-10-15",
+            "chars": 451
+          }
+        ]
+      },
+      {
+        "title": "32. UML：对齐语义的野心，与它为什么\"死了\"",
+        "anchor": "32-uml",
+        "chars": 1340,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "32.1 它要做的是\"语义的对齐\"，而这恰恰是人类天生做不好的",
+            "anchor": "321",
+            "chars": 476
+          },
+          {
+            "title": "32.2 UML 的办法：把能对齐的和不能对齐的剥离出来",
+            "anchor": "322-uml",
+            "chars": 430
+          },
+          {
+            "title": "32.3 但今天，UML 已经死了",
+            "anchor": "323-uml",
+            "chars": 192
+          }
+        ]
+      },
+      {
+        "title": "33. 用 AI 备课：796 页 UML spec 与教育平权的算力问题",
+        "anchor": "33-ai-796-uml-spec",
+        "chars": 1064,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "33.1 分 subagent、带 overlap 地切片，每个读 50 页",
+            "anchor": "331-subagent-overlap-50",
+            "chars": 311
+          },
+          {
+            "title": "33.2 于是这是一个值得思考的问题：我们还学得起吗",
+            "anchor": "332",
+            "chars": 474
+          }
+        ]
+      },
+      {
+        "title": "34. 结语：哪些 intention 必须定死，哪些留白",
+        "anchor": "34-intention",
+        "chars": 332,
+        "imgs": 1,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 开场：正式进入软件工程",
+          "2. Jev 与 System One：百毫秒级实时决策打开的赛道",
+          "3. 被压缩的时间轴：从 1956 到 GPT-6",
+          "4. Noam Brown：模型现在的短板是\"品味\"",
+          "5. 数据分布工程：scaling law 的第二个维度"
+        ],
+        "chars": 5058
+      },
+      {
+        "segs": [
+          "6. RSI 飞轮、学术界的黄昏与\"斩杀线\"",
+          "7. intent → spec → implementation：软件就是这三者之间的 gap",
+          "8. MVP：用最少的实现去补齐 gap",
+          "9. 一个晚上的 AI slop：把打印机和扫描仪抽象成 self-service",
+          "10. 非标设备的驱动：让 AI 自己 probe 参数",
+          "11. 软件公司的消亡：app 沦为一个接口",
+          "12. 下一个实验预告：让 assistant 驱动物理设备"
+        ],
+        "chars": 5798
+      },
+      {
+        "segs": [
+          "13. 1960 年代：硬件贵、码农贵、客户不知道自己要什么",
+          "14. 1968 年的遐想：Boys' Life 与\"未来的学校\"",
+          "15. 软件为什么难：需求是拍脑袋想出来的",
+          "16. 软件危机：进度、成本、质量一起失控",
+          "17. Go To Statement Considered Harmful（1968）",
+          "18. The Humble Programmer（1972）：nicely factored solutions",
+          "19. 软件工程的诞生：NATO 1968 与 Margaret Hamilton",
+          "20. The never going to happen can happen：防御性编程的起点"
+        ],
+        "chars": 5280
+      },
+      {
+        "segs": [
+          "21. IEEE 的定义：把个人英雄主义变成 checklist",
+          "22. Royce 1970：瀑布模型的出处，其实是在批判瀑布模型",
+          "23. 瀑布为什么会失败：测试是链条上第一个物理事件",
+          "24. Do it twice 与 pilot system：1970 年版的 MVP",
+          "25. 用 AI 读一手资料：知识的有损压缩不再必要"
+        ],
+        "chars": 4949
+      },
+      {
+        "segs": [
+          "26. 用今天的实践回读 Royce：TDD、敏捷与 data dependency",
+          "27. 软件工程变成了什么：为每个阶段创建方法与工具"
+        ],
+        "chars": 5093
+      },
+      {
+        "segs": [
+          "28. 语言的阶梯：从 checklist 到 DSL 再到编程语言",
+          "29. 学习顺序：bottom-up 还是 product-first",
+          "30. 质量保障的谱系：QuickCheck、traceability 与\"2500 个码农\"",
+          "31. Design by contract：Eiffel 与\"编译即证明\"的预言"
+        ],
+        "chars": 5632
+      },
+      {
+        "segs": [
+          "32. UML：对齐语义的野心，与它为什么\"死了\"",
+          "33. 用 AI 备课：796 页 UML spec 与教育平权的算力问题",
+          "34. 结语：哪些 intention 必须定死，哪些留白"
+        ],
+        "chars": 2736
+      }
+    ]
+  },
+  {
+    "num": "06",
+    "title": "需求和架构 (1)",
+    "totalChars": 32557,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 231,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_1",
+        "chars": 632,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 回顾：软件危机、Royce，与那张错综复杂的依赖网络",
+        "anchor": "1-royce",
+        "chars": 1439,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "2. pre-AI 时代留下的两个概念：traceability 与 UML",
+        "anchor": "2-pre-ai-traceability-uml",
+        "chars": 380,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "3. 软件其实一点都不\"软\"",
+        "anchor": "3",
+        "chars": 869,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "4. 被迫从底层学起：今天讲 intent → spec 的那一段",
+        "anchor": "4-intent-spec",
+        "chars": 936,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "5. 三段杠杆：需求、产品、架构",
+        "anchor": "5",
+        "chars": 2499,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "5.1 MVP：先做最重要的功能，不要研究即将扔掉的东西",
+            "anchor": "51-mvp",
+            "chars": 479
+          },
+          {
+            "title": "5.2 几个字的 prompt，会长出完全不同的 MVP",
+            "anchor": "52-prompt-mvp",
+            "chars": 1083
+          },
+          {
+            "title": "5.3 产品设计：你的产品只有你自己用",
+            "anchor": "53",
+            "chars": 309
+          },
+          {
+            "title": "5.4 插曲：现场翻车，以及 AI 从不主动写的日志",
+            "anchor": "54-ai",
+            "chars": 273
+          }
+        ]
+      },
+      {
+        "title": "6. 需求工程：学生为什么见不到真正的客户",
+        "anchor": "6",
+        "chars": 258,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "7. 教务系统现场巡礼：史诗级的需求爆炸",
+        "anchor": "7",
+        "chars": 2206,
+        "imgs": 10,
+        "h3": [
+          {
+            "title": "7.1 史诗级的更新：可以直接问它",
+            "anchor": "71",
+            "chars": 484
+          },
+          {
+            "title": "7.2 一个非常典型的业务系统",
+            "anchor": "72",
+            "chars": 391
+          },
+          {
+            "title": "7.3 一个个功能点：条件弹窗、bug、与非功能性需求",
+            "anchor": "73-bug",
+            "chars": 278
+          },
+          {
+            "title": "7.4 助教与慕课：需求叠加出来的史诗级 bug",
+            "anchor": "74-bug",
+            "chars": 650
+          },
+          {
+            "title": "7.5 你们不敢，agent 敢",
+            "anchor": "75-agent",
+            "chars": 250
+          }
+        ]
+      },
+      {
+        "title": "8. 让 GPT 爬出一份\"真的\"需求说明书",
+        "anchor": "8-gpt",
+        "chars": 594,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "9. 需求清单里的 traceability，与\"tedious 到你不想干\"",
+        "anchor": "9-traceabilitytedious",
+        "chars": 1452,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "9.1 有编号的 ID 就是 traceability",
+            "anchor": "91-id-traceability",
+            "chars": 268
+          },
+          {
+            "title": "9.2 当你真正做软件的时候，复杂就来了",
+            "anchor": "92",
+            "chars": 431
+          },
+          {
+            "title": "9.3 tedious 到你根本就不想干",
+            "anchor": "93-tedious",
+            "chars": 701
+          }
+        ]
+      },
+      {
+        "title": "10. AI 的魅力时刻：一份需求文档 → 一个假的教务系统",
+        "anchor": "10-ai",
+        "chars": 1263,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "10.1 需求无非就是把客户想要什么想清楚",
+            "anchor": "101",
+            "chars": 444
+          }
+        ]
+      },
+      {
+        "title": "11. 行业壁垒：做软件是被迫从零开始的",
+        "anchor": "11",
+        "chars": 642,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "12. 定律：需求永远不可能说清楚，而且不是一成不变的",
+        "anchor": "12",
+        "chars": 1593,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "12.1 离散数学拆课：一个 AI 虚构但真的会发生的案例",
+            "anchor": "121-ai",
+            "chars": 708
+          },
+          {
+            "title": "12.2 裂缝会传递到系统里的各个部分",
+            "anchor": "122",
+            "chars": 366
+          },
+          {
+            "title": "12.3 最后的兜底：override 与打电话给工程师",
+            "anchor": "123-override",
+            "chars": 439
+          }
+        ]
+      },
+      {
+        "title": "13. 一次真实的 500 事故：绕过前端校验",
+        "anchor": "13-500",
+        "chars": 959,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "13.1 所以：需求只是一个 lesson，而 AI 给了你驾驭它的错觉",
+            "anchor": "131-lesson-ai",
+            "chars": 354
+          }
+        ]
+      },
+      {
+        "title": "14. There is no silver bullet",
+        "anchor": "14-there-is-no-silver-bullet",
+        "chars": 339,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "15. 无处不在的架构：第一步要做的其实是架构",
+        "anchor": "15",
+        "chars": 669,
+        "imgs": 3,
+        "h3": []
+      },
+      {
+        "title": "16. getopt：命令行参数解析里的架构",
+        "anchor": "16-getopt",
+        "chars": 2124,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "16.1 随时随地都有 intent / spec / implementation",
+            "anchor": "161-intent-spec-implementation",
+            "chars": 680
+          }
+        ]
+      },
+      {
+        "title": "17. 汉诺塔的四种表达：架构是一种品位",
+        "anchor": "17",
+        "chars": 3143,
+        "imgs": 6,
+        "h3": [
+          {
+            "title": "17.1 表达一：GPT-6 —— 一切都是数学规律",
+            "anchor": "171-gpt-6",
+            "chars": 823
+          },
+          {
+            "title": "17.2 表达二：DeepSeek V4 Flash —— 递归是栈",
+            "anchor": "172-deepseek-v4-flash",
+            "chars": 647
+          },
+          {
+            "title": "17.3 表达三：我 —— 程序是一个状态机，所以我写一个 C 语言解释器",
+            "anchor": "173-c",
+            "chars": 828
+          },
+          {
+            "title": "17.4 表达四：CSDN —— 训练还没有收敛",
+            "anchor": "174-csdn",
+            "chars": 321
+          },
+          {
+            "title": "17.5 跳出问题看问题",
+            "anchor": "175",
+            "chars": 121
+          }
+        ]
+      },
+      {
+        "title": "18. 架构能力从哪来：压缩就是智能",
+        "anchor": "18",
+        "chars": 421,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "19. 2000 行的架构：在 Excel 里生成二维码",
+        "anchor": "19-2000-excel",
+        "chars": 1746,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "19.1 agent 知道自己不会做，于是它开始\"做架构\"",
+            "anchor": "191-agent",
+            "chars": 279
+          },
+          {
+            "title": "19.2 直接写成一个公式的后果：一页 Lisp",
+            "anchor": "192-lisp",
+            "chars": 209
+          },
+          {
+            "title": "19.3 需求看起来明确，但其实有很多坑：Excel 是有版本的",
+            "anchor": "193-excel",
+            "chars": 900
+          }
+        ]
+      },
+      {
+        "title": "20. 跳出问题看问题：这其实是一个编译问题",
+        "anchor": "20",
+        "chars": 2793,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "20.1 py2xl 不存在，而 LLM 直接上手就做",
+            "anchor": "201-py2xl-llm",
+            "chars": 286
+          },
+          {
+            "title": "20.2 我要的其实是一个中间语言",
+            "anchor": "202",
+            "chars": 534
+          },
+          {
+            "title": "20.3 于是流程变成了：LLM 生成 → Python 验证 → Excel 交付",
+            "anchor": "203-llm-python-excel",
+            "chars": 947
+          },
+          {
+            "title": "20.4 在架构上继续发展：优化",
+            "anchor": "204",
+            "chars": 521
+          }
+        ]
+      },
+      {
+        "title": "21. 50 万行的架构：AI 实现的教务系统长什么样",
+        "anchor": "21-50-ai",
+        "chars": 1718,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "21.1 一个 monolithic 的 54KB / 83KB / 38KB",
+            "anchor": "211-monolithic-54kb-83kb-38kb",
+            "chars": 416
+          },
+          {
+            "title": "21.2 让 D 老师来评价一下",
+            "anchor": "212-d",
+            "chars": 1102
+          }
+        ]
+      },
+      {
+        "title": "22. CRUD 的基本原理：世界是一台状态机",
+        "anchor": "22-crud",
+        "chars": 1474,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "22.1 normal form：用 id 引用，铲除冗余的 dependency",
+            "anchor": "221-normal-form-id-dependency",
+            "chars": 489
+          },
+          {
+            "title": "22.2 状态迁移：一次退学就是一次 UPDATE",
+            "anchor": "222-update",
+            "chars": 645
+          }
+        ]
+      },
+      {
+        "title": "23. CRUD 为什么会死：丢掉的历史与无法解释的黑洞",
+        "anchor": "23-crud",
+        "chars": 1191,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "23.1 一个字符串就能让数据库内部不一致",
+            "anchor": "231",
+            "chars": 158
+          },
+          {
+            "title": "23.2 \"是否允许毕业\"：一个由历史算出来的列",
+            "anchor": "232",
+            "chars": 440
+          },
+          {
+            "title": "23.3 建模不了的物理世界，最后都变成黑洞",
+            "anchor": "233",
+            "chars": 457
+          }
+        ]
+      },
+      {
+        "title": "24. \"南大没系了\"：改名引发的数据库迁移两难",
+        "anchor": "24",
+        "chars": 1492,
+        "imgs": 3,
+        "h3": []
+      },
+      {
+        "title": "25. 手艺活：一家公司，和一个研究生院的屎山",
+        "anchor": "25",
+        "chars": 784,
+        "imgs": 0,
+        "h3": [
+          {
+            "title": "25.1 我读 PhD 时室友的那个项目",
+            "anchor": "251-phd",
+            "chars": 454
+          }
+        ]
+      },
+      {
+        "title": "26. 如果重做架构：persistent data structure 与三种等价的视图",
+        "anchor": "26-persistent-data-structure",
+        "chars": 920,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "26.1 从\"存一棵树\"到\"存所有版本的树\"",
+            "anchor": "261",
+            "chars": 613
+          },
+          {
+            "title": "26.2 三种等价的视图：状态 / 日志 / delta",
+            "anchor": "262-delta",
+            "chars": 93
+          }
+        ]
+      },
+      {
+        "title": "27. Event sourcing：先把干的所有事情都记下来",
+        "anchor": "27-event-sourcing",
+        "chars": 1938,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "27.1 \"复学\"这个需求之前没有被考虑过",
+            "anchor": "271",
+            "chars": 727
+          },
+          {
+            "title": "27.2 计算机系 / 计算机学院的问题也好解了",
+            "anchor": "272",
+            "chars": 375
+          },
+          {
+            "title": "27.3 恭喜你，你发明了 event sourcing",
+            "anchor": "273-event-sourcing",
+            "chars": 447
+          },
+          {
+            "title": "27.4 那些 fancy 的概念，其实你都不需要",
+            "anchor": "274-fancy",
+            "chars": 293
+          }
+        ]
+      },
+      {
+        "title": "附：本讲的三条主线",
+        "anchor": "_2",
+        "chars": 481,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "附：本讲官方参考与延伸阅读",
+        "anchor": "_3",
+        "chars": 428,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "附录：课堂未展示的幻灯片",
+        "anchor": "_4",
+        "chars": 75,
+        "imgs": 7,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 回顾：软件危机、Royce，与那张错综复杂的依赖网络",
+          "2. pre-AI 时代留下的两个概念：traceability 与 UML",
+          "3. 软件其实一点都不\"软\"",
+          "4. 被迫从底层学起：今天讲 intent → spec 的那一段"
+        ],
+        "chars": 4487
+      },
+      {
+        "segs": [
+          "5. 三段杠杆：需求、产品、架构",
+          "6. 需求工程：学生为什么见不到真正的客户",
+          "7. 教务系统现场巡礼：史诗级的需求爆炸",
+          "8. 让 GPT 爬出一份\"真的\"需求说明书"
+        ],
+        "chars": 5557
+      },
+      {
+        "segs": [
+          "9. 需求清单里的 traceability，与\"tedious 到你不想干\"",
+          "10. AI 的魅力时刻：一份需求文档 → 一个假的教务系统",
+          "11. 行业壁垒：做软件是被迫从零开始的",
+          "12. 定律：需求永远不可能说清楚，而且不是一成不变的",
+          "13. 一次真实的 500 事故：绕过前端校验"
+        ],
+        "chars": 5909
+      },
+      {
+        "segs": [
+          "14. There is no silver bullet",
+          "15. 无处不在的架构：第一步要做的其实是架构",
+          "16. getopt：命令行参数解析里的架构",
+          "17. 汉诺塔的四种表达：架构是一种品位"
+        ],
+        "chars": 6275
+      },
+      {
+        "segs": [
+          "18. 架构能力从哪来：压缩就是智能",
+          "19. 2000 行的架构：在 Excel 里生成二维码",
+          "20. 跳出问题看问题：这其实是一个编译问题"
+        ],
+        "chars": 4960
+      },
+      {
+        "segs": [
+          "21. 50 万行的架构：AI 实现的教务系统长什么样",
+          "22. CRUD 的基本原理：世界是一台状态机",
+          "23. CRUD 为什么会死：丢掉的历史与无法解释的黑洞",
+          "24. \"南大没系了\"：改名引发的数据库迁移两难"
+        ],
+        "chars": 5875
+      },
+      {
+        "segs": [
+          "25. 手艺活：一家公司，和一个研究生院的屎山",
+          "26. 如果重做架构：persistent data structure 与三种等价的视图",
+          "27. Event sourcing：先把干的所有事情都记下来",
+          "附：本讲的三条主线",
+          "附：本讲官方参考与延伸阅读",
+          "附录：课堂未展示的幻灯片"
+        ],
+        "chars": 4626
+      }
+    ]
+  },
+  {
+    "num": "07",
+    "title": "需求和架构 (2)",
+    "totalChars": 28637,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 289,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_1",
+        "chars": 215,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 需求与架构：怎样驾驭复杂性",
+        "anchor": "1",
+        "chars": 2585,
+        "imgs": 5,
+        "h3": [
+          {
+            "title": "1.1 从十行到五十万行：架构无处不在",
+            "anchor": "11",
+            "chars": 538
+          },
+          {
+            "title": "1.2 本质复杂性与附带复杂性",
+            "anchor": "12",
+            "chars": 692
+          },
+          {
+            "title": "1.3 需求收缩 intent 空间，架构收缩 spec / impl 空间",
+            "anchor": "13-intent-spec-impl",
+            "chars": 1162
+          }
+        ]
+      },
+      {
+        "title": "2. 尊重自己的\"小脑袋\"",
+        "anchor": "2_1",
+        "chars": 4791,
+        "imgs": 6,
+        "h3": [
+          {
+            "title": "2.1 用 AI 读一手经典：Structured Programming",
+            "anchor": "21-ai-structured-programming",
+            "chars": 778
+          },
+          {
+            "title": "2.2 On Our Inability to Do Much",
+            "anchor": "22-on-our-inability-to-do-much",
+            "chars": 581
+          },
+          {
+            "title": "2.3 三种思维辅助与\"珍珠项链\"",
+            "anchor": "23",
+            "chars": 720
+          },
+          {
+            "title": "2.4 层次化程序结构：类、对象与协程",
+            "anchor": "24",
+            "chars": 1013
+          },
+          {
+            "title": "2.5 让 AI 带我们读\"概念层次\"",
+            "anchor": "25-ai",
+            "chars": 1527
+          }
+        ]
+      },
+      {
+        "title": "3. 好的架构，设计的是一片解空间",
+        "anchor": "3",
+        "chars": 3119,
+        "imgs": 6,
+        "h3": [
+          {
+            "title": "3.1 阅读经典（1990s）：名字、联想与品味",
+            "anchor": "31-1990s",
+            "chars": 580
+          },
+          {
+            "title": "3.2 Growing a Language：出路不是二选一，而是生长",
+            "anchor": "32-growing-a-language",
+            "chars": 1847
+          },
+          {
+            "title": "3.3 好的架构设计的是解空间",
+            "anchor": "33",
+            "chars": 276
+          },
+          {
+            "title": "3.4 阅读经典，建立品味：一个\"大学毁灭计划\"",
+            "anchor": "34",
+            "chars": 399
+          }
+        ]
+      },
+      {
+        "title": "4. UNIX：组合规则比现成用途更有力量",
+        "anchor": "4-unix",
+        "chars": 2402,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "4.1 三条原则，精髓在第三条",
+            "anchor": "41",
+            "chars": 946
+          },
+          {
+            "title": "4.2 组合需要共同约定：POSIX",
+            "anchor": "42-posix",
+            "chars": 617
+          },
+          {
+            "title": "4.3 使用者创造新的用途",
+            "anchor": "43",
+            "chars": 756
+          }
+        ]
+      },
+      {
+        "title": "5. 关系数据库：分开\"理解数据\"与\"存放数据\"",
+        "anchor": "5",
+        "chars": 1826,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "5.1 Codd 1970：把物理世界的状态投射到关系上",
+            "anchor": "51-codd-1970",
+            "chars": 824
+          },
+          {
+            "title": "5.2 现实、关系与存储",
+            "anchor": "52",
+            "chars": 943
+          }
+        ]
+      },
+      {
+        "title": "6. Internet：在持续变化中保持协作",
+        "anchor": "6-internet",
+        "chars": 1827,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "6.1 分层与 TCP/IP",
+            "anchor": "61-tcpip",
+            "chars": 457
+          },
+          {
+            "title": "6.2 唯一永存的原则是变化本身",
+            "anchor": "62",
+            "chars": 951
+          },
+          {
+            "title": "6.3 Systems：每一轮浪潮的新抽象",
+            "anchor": "63-systems",
+            "chars": 364
+          }
+        ]
+      },
+      {
+        "title": "7. 从\"一个页面一段 SQL\"到 MVC",
+        "anchor": "7-sql-mvc",
+        "chars": 3867,
+        "imgs": 5,
+        "h3": [
+          {
+            "title": "7.1 每个页面就是一个 SQL transaction",
+            "anchor": "71-sql-transaction",
+            "chars": 777
+          },
+          {
+            "title": "7.2 Java Web：直接在 HTML 里写代码",
+            "anchor": "72-java-web-html",
+            "chars": 933
+          },
+          {
+            "title": "7.3 JSP：从 Java 片段到表达式与标签",
+            "anchor": "73-jsp-java",
+            "chars": 656
+          },
+          {
+            "title": "7.4 MVC：让不同的变化各有归属",
+            "anchor": "74-mvc",
+            "chars": 804
+          },
+          {
+            "title": "7.5 一次选课请求",
+            "anchor": "75",
+            "chars": 523
+          }
+        ]
+      },
+      {
+        "title": "8. 界面状态也是状态：MVVM 与 React",
+        "anchor": "8-mvvm-react",
+        "chars": 2349,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "8.1 把 ViewState 也当成 Model",
+            "anchor": "81-viewstate-model",
+            "chars": 506
+          },
+          {
+            "title": "8.2 MVVM：让界面绑定状态",
+            "anchor": "82-mvvm",
+            "chars": 774
+          },
+          {
+            "title": "8.3 React：用状态快照描述界面",
+            "anchor": "83-react",
+            "chars": 689
+          },
+          {
+            "title": "8.4 Vue 与 React：同一个课程筛选框",
+            "anchor": "84-vue-react",
+            "chars": 340
+          }
+        ]
+      },
+      {
+        "title": "9. 把复杂性放进 Model，还远远不够",
+        "anchor": "9-model",
+        "chars": 1078,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "9.1 长流程与强规则",
+            "anchor": "91",
+            "chars": 916
+          }
+        ]
+      },
+      {
+        "title": "10. 把过去、现在和未来分开",
+        "anchor": "10",
+        "chars": 5119,
+        "imgs": 8,
+        "h3": [
+          {
+            "title": "10.1 复式记账：同一笔业务，保持会计等式",
+            "anchor": "101",
+            "chars": 579
+          },
+          {
+            "title": "10.2 记账架构：Event Sourcing 与 LLM as a Compiler",
+            "anchor": "102-event-sourcing-llm-as-a-compiler",
+            "chars": 1761
+          },
+          {
+            "title": "10.3 从分录到报表",
+            "anchor": "103",
+            "chars": 220
+          },
+          {
+            "title": "10.4 记账为什么麻烦？\"当前状态\"编码了过去、现在与未来",
+            "anchor": "104",
+            "chars": 312
+          },
+          {
+            "title": "10.5 Event Sourcing 和复杂性分解",
+            "anchor": "105-event-sourcing",
+            "chars": 2232
+          }
+        ]
+      },
+      {
+        "title": "11. 教务系统：让毕业结论有一条可追溯的计算路径",
+        "anchor": "11_1",
+        "chars": 1047,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "11.1 显式建模 Data Dependency",
+            "anchor": "111-data-dependency",
+            "chars": 1006
+          }
+        ]
+      },
+      {
+        "title": "12. 从状态一致性问题，转向计算正确性问题",
+        "anchor": "12_1",
+        "chars": 1508,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "12.1 SQL 的 Billion Dollar Mistake",
+            "anchor": "121-sql-billion-dollar-mistake",
+            "chars": 809
+          },
+          {
+            "title": "12.2 保存 Source of Truth",
+            "anchor": "122-source-of-truth",
+            "chars": 518
+          },
+          {
+            "title": "12.3 对生成式软件工程的意义",
+            "anchor": "123",
+            "chars": 159
+          }
+        ]
+      },
+      {
+        "title": "附：官方参考与延伸阅读",
+        "anchor": "_2",
+        "chars": 1324,
+        "imgs": 0,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 需求与架构：怎样驾驭复杂性",
+          "2. 尊重自己的\"小脑袋\""
+        ],
+        "chars": 7880
+      },
+      {
+        "segs": [
+          "3. 好的架构，设计的是一片解空间",
+          "4. UNIX：组合规则比现成用途更有力量"
+        ],
+        "chars": 5521
+      },
+      {
+        "segs": [
+          "5. 关系数据库：分开\"理解数据\"与\"存放数据\"",
+          "6. Internet：在持续变化中保持协作"
+        ],
+        "chars": 3653
+      },
+      {
+        "segs": [
+          "7. 从\"一个页面一段 SQL\"到 MVC"
+        ],
+        "chars": 3867
+      },
+      {
+        "segs": [
+          "8. 界面状态也是状态：MVVM 与 React",
+          "9. 把复杂性放进 Model，还远远不够",
+          "10. 把过去、现在和未来分开"
+        ],
+        "chars": 8546
+      },
+      {
+        "segs": [
+          "11. 教务系统：让毕业结论有一条可追溯的计算路径",
+          "12. 从状态一致性问题，转向计算正确性问题",
+          "附：官方参考与延伸阅读"
+        ],
+        "chars": 3879
+      }
+    ]
+  },
+  {
+    "num": "08",
+    "title": "Agent-native 开发",
+    "totalChars": 28114,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 482,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_1",
+        "chars": 164,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 回顾与开场：从\"实验二\"说起",
+        "anchor": "1",
+        "chars": 2260,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "1.1 开场：把日常 job 交给 Agent",
+            "anchor": "11-job-agent",
+            "chars": 521
+          },
+          {
+            "title": "1.2 软件工程解决的是一类搜索问题",
+            "anchor": "12",
+            "chars": 847
+          },
+          {
+            "title": "1.3 AI 给我们的最大能力：随时可以开始",
+            "anchor": "13-ai",
+            "chars": 775
+          }
+        ]
+      },
+      {
+        "title": "2. Agent Loop：从一个 150 行的原型开始",
+        "anchor": "2-agent-loop-150",
+        "chars": 7613,
+        "imgs": 8,
+        "h3": [
+          {
+            "title": "2.1 AI 越来越自主，也还没有\"万能\"",
+            "anchor": "21-ai",
+            "chars": 498
+          },
+          {
+            "title": "2.2 模型为什么不会一直尝试下去",
+            "anchor": "22",
+            "chars": 573
+          },
+          {
+            "title": "2.3 一个 150 行的 ReAct Agent：bash tool 就是全部接口",
+            "anchor": "23-150-react-agentbash-tool",
+            "chars": 1258
+          },
+          {
+            "title": "2.4 主循环就是一个 while",
+            "anchor": "24-while",
+            "chars": 1089
+          },
+          {
+            "title": "2.5 Ralph Loop：三行脚本，和一个笨拙却不放弃的名字",
+            "anchor": "25-ralph-loop",
+            "chars": 579
+          },
+          {
+            "title": "2.6 会漂移的模型：舔狗、屎山与\"扶起来\"",
+            "anchor": "26",
+            "chars": 797
+          },
+          {
+            "title": "2.7 Everything is a state machine：工作区是状态，Agent 是状态迁移",
+            "anchor": "27-everything-is-a-state-machineagent",
+            "chars": 1648
+          },
+          {
+            "title": "2.8 我也实现了一个 Ralph Loop，以及一个对照实验",
+            "anchor": "28-ralph-loop",
+            "chars": 716
+          },
+          {
+            "title": "2.9 这个 design space，地球人都不知道",
+            "anchor": "29-design-space",
+            "chars": 411
+          }
+        ]
+      },
+      {
+        "title": "3. 每一次迁移都检查：重新发现 CI/CD",
+        "anchor": "3-cicd",
+        "chars": 5510,
+        "imgs": 7,
+        "h3": [
+          {
+            "title": "3.1 那条最重要的提示词",
+            "anchor": "31",
+            "chars": 312
+          },
+          {
+            "title": "3.2 开发者是不可信的：两条公理与人的投机",
+            "anchor": "32",
+            "chars": 517
+          },
+          {
+            "title": "3.3 祝贺你，重新发明了 CI/CD",
+            "anchor": "33-cicd",
+            "chars": 1087
+          },
+          {
+            "title": "3.4 Hook：事件发生，执行指定动作",
+            "anchor": "34-hook",
+            "chars": 1186
+          },
+          {
+            "title": "3.5 把 CI/CD 写成 Spec",
+            "anchor": "35-cicd-spec",
+            "chars": 526
+          },
+          {
+            "title": "3.6 CI 在 Agentic AI 时代的含金量",
+            "anchor": "36-ci-agentic-ai",
+            "chars": 1844
+          }
+        ]
+      },
+      {
+        "title": "4. Agent Native：把工程知识放进环境",
+        "anchor": "4-agent-native",
+        "chars": 3439,
+        "imgs": 5,
+        "h3": [
+          {
+            "title": "4.1 Harness engineering：从空仓库开始",
+            "anchor": "41-harness-engineering",
+            "chars": 794
+          },
+          {
+            "title": "4.2 把品味做成机制",
+            "anchor": "42",
+            "chars": 429
+          },
+          {
+            "title": "4.3 落差：ClosedAI 与三层门控",
+            "anchor": "43-closedai",
+            "chars": 473
+          },
+          {
+            "title": "4.4 别人的经验：Stripe 的 Minions 与混合工作流",
+            "anchor": "44-stripe-minions",
+            "chars": 493
+          },
+          {
+            "title": "4.5 并行 Agent 会卡在同一个 Bug 上：Anthropic 的 16 个 Agent",
+            "anchor": "45-agent-bug-anthropic-16-agent",
+            "chars": 502
+          },
+          {
+            "title": "4.6 我们自己的做法：把进展画在架构图上",
+            "anchor": "46",
+            "chars": 542
+          }
+        ]
+      },
+      {
+        "title": "5. DeepSeek Harness：一个把经验写成门禁的项目",
+        "anchor": "5-deepseek-harness",
+        "chars": 4747,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "5.1 第一眼就不一样：为什么要用中文写文档",
+            "anchor": "51",
+            "chars": 403
+          },
+          {
+            "title": "5.2 三套件 + 一个门禁：中英文文档如何保持一致",
+            "anchor": "52",
+            "chars": 1426
+          },
+          {
+            "title": "5.3 人感是可校准的规范",
+            "anchor": "53",
+            "chars": 489
+          },
+          {
+            "title": "5.4 从 git 历史看经验是怎么长出来的",
+            "anchor": "54-git",
+            "chars": 573
+          },
+          {
+            "title": "5.5 还有哪些门禁",
+            "anchor": "55",
+            "chars": 838
+          },
+          {
+            "title": "5.6 代价与\"监工\"的位置",
+            "anchor": "56",
+            "chars": 483
+          },
+          {
+            "title": "5.7 这些东西是怎么学会的",
+            "anchor": "57",
+            "chars": 395
+          }
+        ]
+      },
+      {
+        "title": "6. 真正的经验",
+        "anchor": "6",
+        "chars": 970,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "6.1 很难\"凭空想出\"",
+            "anchor": "61",
+            "chars": 169
+          },
+          {
+            "title": "6.2 垃圾回收解决不了的问题",
+            "anchor": "62",
+            "chars": 309
+          },
+          {
+            "title": "6.3 Friendster：看出怎么改，还要改得动",
+            "anchor": "63-friendster",
+            "chars": 468
+          }
+        ]
+      },
+      {
+        "title": "7. 一个社会性的威胁",
+        "anchor": "7",
+        "chars": 2600,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "7.1 好想法也会 slop 化",
+            "anchor": "71-slop",
+            "chars": 629
+          },
+          {
+            "title": "7.2 没有 token，就没有做很多次尝试的机会",
+            "anchor": "72-token",
+            "chars": 398
+          },
+          {
+            "title": "7.3 斩杀线：从博士生到本科生",
+            "anchor": "73",
+            "chars": 578
+          },
+          {
+            "title": "7.4 大学、资本与新的教育形态",
+            "anchor": "74",
+            "chars": 818
+          },
+          {
+            "title": "7.5 这不就斩杀了吗……",
+            "anchor": "75",
+            "chars": 150
+          }
+        ]
+      },
+      {
+        "title": "8. 结语：让下一次尝试比上一次更有价值",
+        "anchor": "8",
+        "chars": 648,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "附：官方参考与延伸阅读",
+        "anchor": "_2",
+        "chars": 1309,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "附录：课堂未展示的幻灯片",
+        "anchor": "_3",
+        "chars": 75,
+        "imgs": 2,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 回顾与开场：从\"实验二\"说起",
+          "2. Agent Loop：从一个 150 行的原型开始"
+        ],
+        "chars": 10519
+      },
+      {
+        "segs": [
+          "3. 每一次迁移都检查：重新发现 CI/CD"
+        ],
+        "chars": 5510
+      },
+      {
+        "segs": [
+          "4. Agent Native：把工程知识放进环境",
+          "5. DeepSeek Harness：一个把经验写成门禁的项目"
+        ],
+        "chars": 8186
+      },
+      {
+        "segs": [
+          "6. 真正的经验",
+          "7. 一个社会性的威胁",
+          "8. 结语：让下一次尝试比上一次更有价值",
+          "附：官方参考与延伸阅读",
+          "附录：课堂未展示的幻灯片"
+        ],
+        "chars": 5602
+      }
+    ]
+  },
+  {
+    "num": "09",
+    "title": "DeepSeek Harness (1)",
+    "totalChars": 20309,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 588,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_1",
+        "chars": 82,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 需求：当软件工程的概念每半年被重新发明一次",
+        "anchor": "1",
+        "chars": 6265,
+        "imgs": 13,
+        "h3": [
+          {
+            "title": "1.1 你现在是一个 CTO",
+            "anchor": "11-cto",
+            "chars": 745
+          },
+          {
+            "title": "1.2 \"我需要一把锁\"：版本控制的下一道题",
+            "anchor": "12",
+            "chars": 355
+          },
+          {
+            "title": "1.3 从 150 行 mini agent 出发",
+            "anchor": "13-150-mini-agent",
+            "chars": 901
+          },
+          {
+            "title": "1.4 一个不 trivial 的任务：把仙林校区建成 3D",
+            "anchor": "14-trivial-3d",
+            "chars": 727
+          },
+          {
+            "title": "1.5 为什么它不能是产品：一个被断网打断的下午",
+            "anchor": "15",
+            "chars": 956
+          },
+          {
+            "title": "1.6 从一个 MVP 到一个产品：需求是这样膨胀的",
+            "anchor": "16-mvp",
+            "chars": 850
+          },
+          {
+            "title": "1.7 真正的挑战：需求改变（Grok Bot 时刻）",
+            "anchor": "17-grok-bot",
+            "chars": 935
+          },
+          {
+            "title": "1.8 时间倒回 2026-06-10 23:00",
+            "anchor": "18-2026-06-10-2300",
+            "chars": 490
+          }
+        ]
+      },
+      {
+        "title": "2. 架构：没有免费的午餐",
+        "anchor": "2",
+        "chars": 4601,
+        "imgs": 5,
+        "h3": [
+          {
+            "title": "2.1 顺着需求做架构，会得到什么",
+            "anchor": "21",
+            "chars": 586
+          },
+          {
+            "title": "2.2 受限与自由：架构是一个 spectrum",
+            "anchor": "22-spectrum",
+            "chars": 1411
+          },
+          {
+            "title": "2.3 案例：MapReduce 用\"限制\"换来一个抽象",
+            "anchor": "23-mapreduce",
+            "chars": 1328
+          },
+          {
+            "title": "2.4 Agent harness 的 first principle：Everything is a plugin",
+            "anchor": "24-agent-harness-first-principleeverything-is-a-plugin",
+            "chars": 726
+          },
+          {
+            "title": "2.5 Cordis：谁负责进程管理",
+            "anchor": "25-cordis",
+            "chars": 521
+          }
+        ]
+      },
+      {
+        "title": "3. 设计：一个以事件为地基的世界模型",
+        "anchor": "3",
+        "chars": 5654,
+        "imgs": 10,
+        "h3": [
+          {
+            "title": "3.1 Session 是唯一的 ground truth",
+            "anchor": "31-session-ground-truth",
+            "chars": 394
+          },
+          {
+            "title": "3.2 Event bus：插件唯一的公共语言",
+            "anchor": "32-event-bus",
+            "chars": 1324
+          },
+          {
+            "title": "3.3 投影：同一份事实，两种视图",
+            "anchor": "33",
+            "chars": 1086
+          },
+          {
+            "title": "3.4 原子能力：hook 尚未落盘的事件",
+            "anchor": "34-hook",
+            "chars": 228
+          },
+          {
+            "title": "3.5 一个例子：把时区和指纹注入上下文",
+            "anchor": "35",
+            "chars": 439
+          },
+          {
+            "title": "3.6 白板一块，为什么是核弹",
+            "anchor": "36",
+            "chars": 646
+          },
+          {
+            "title": "3.7 creator mode 与\"许愿式插件\"",
+            "anchor": "37-creator-mode",
+            "chars": 958
+          },
+          {
+            "title": "3.8 代价：插件不是万能的",
+            "anchor": "38",
+            "chars": 544
+          }
+        ]
+      },
+      {
+        "title": "4. 生态：架构真正的回报",
+        "anchor": "4",
+        "chars": 4827,
+        "imgs": 7,
+        "h3": [
+          {
+            "title": "4.1 release 一个 nothing",
+            "anchor": "41-release-nothing",
+            "chars": 507
+          },
+          {
+            "title": "4.2 第一种用法：给超级应用装 AI 原生能力",
+            "anchor": "42-ai",
+            "chars": 1144
+          },
+          {
+            "title": "4.3 第二种用法：generative UI",
+            "anchor": "43-generative-ui",
+            "chars": 1242
+          },
+          {
+            "title": "4.4 回头看插件本身：入侵了没有",
+            "anchor": "44",
+            "chars": 639
+          },
+          {
+            "title": "4.5 谁的生态：开发者的脑洞 vs 严肃厂商",
+            "anchor": "45-vs",
+            "chars": 880
+          },
+          {
+            "title": "4.6 一个操作系统的样子",
+            "anchor": "46",
+            "chars": 386
+          }
+        ]
+      },
+      {
+        "title": "附：官方参考与延伸阅读",
+        "anchor": "_2",
+        "chars": 643,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "附录：课堂未展示的幻灯片",
+        "anchor": "_3",
+        "chars": 119,
+        "imgs": 5,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 需求：当软件工程的概念每半年被重新发明一次"
+        ],
+        "chars": 6935
+      },
+      {
+        "segs": [
+          "2. 架构：没有免费的午餐"
+        ],
+        "chars": 4601
+      },
+      {
+        "segs": [
+          "3. 设计：一个以事件为地基的世界模型"
+        ],
+        "chars": 5654
+      },
+      {
+        "segs": [
+          "4. 生态：架构真正的回报",
+          "附：官方参考与延伸阅读",
+          "附录：课堂未展示的幻灯片"
+        ],
+        "chars": 5589
+      }
+    ]
+  },
+  {
+    "num": "10",
+    "title": "软件的演化 (航母是怎么造出来的)",
+    "totalChars": 21890,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 374,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_2",
+        "chars": 86,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 暴论与建议：当熟悉的工具开始失效",
+        "anchor": "1",
+        "chars": 3563,
+        "imgs": 6,
+        "h3": [
+          {
+            "title": "1.1 日常震惊瘫坐：ETH 与\"数学的美\"",
+            "anchor": "11-eth",
+            "chars": 963
+          },
+          {
+            "title": "1.2 我们刚好站在\"平坦\"的地方",
+            "anchor": "12",
+            "chars": 525
+          },
+          {
+            "title": "1.3 暴论一：教育循环正在松动",
+            "anchor": "13",
+            "chars": 376
+          },
+          {
+            "title": "1.4 用 AI trajectory 证明自己",
+            "anchor": "14-ai-trajectory",
+            "chars": 1303
+          },
+          {
+            "title": "1.5 上学是一笔期货投资：贷款上班与\"AI 不扩散条约\"",
+            "anchor": "15-ai",
+            "chars": 321
+          }
+        ]
+      },
+      {
+        "title": "2. 软件的演化：航母不是一天造出来的",
+        "anchor": "2",
+        "chars": 10008,
+        "imgs": 9,
+        "h3": [
+          {
+            "title": "2.1 回到 DeepSeek Harness：一个\"什么也没有\"的操作系统",
+            "anchor": "21-deepseek-harness",
+            "chars": 1146
+          },
+          {
+            "title": "2.2 航母的故事：从 USS Midway 说起",
+            "anchor": "22-uss-midway",
+            "chars": 689
+          },
+          {
+            "title": "2.3 从独木舟到\"运煤船改航母\"",
+            "anchor": "23",
+            "chars": 1342
+          },
+          {
+            "title": "2.4 我们也在造航母",
+            "anchor": "24",
+            "chars": 422
+          },
+          {
+            "title": "2.5 软件的\"时间维度\"",
+            "anchor": "25",
+            "chars": 599
+          },
+          {
+            "title": "2.6 演化：哪些东西容易换",
+            "anchor": "26",
+            "chars": 880
+          },
+          {
+            "title": "2.7 理解复杂软件的两种姿势：简化版本 + 版本历史",
+            "anchor": "27",
+            "chars": 1381
+          },
+          {
+            "title": "2.8 到了\"今天\"：仍然是状态机",
+            "anchor": "28",
+            "chars": 467
+          },
+          {
+            "title": "2.9 从\"小事\"到 SWE-bench",
+            "anchor": "29-swe-bench",
+            "chars": 1946
+          },
+          {
+            "title": "2.10 从解题能力到 Taste",
+            "anchor": "210-taste",
+            "chars": 1101
+          }
+        ]
+      },
+      {
+        "title": "3. 回到 DeepSeek Harness：从提交历史里学工程",
+        "anchor": "3-deepseek-harness",
+        "chars": 8726,
+        "imgs": 11,
+        "h3": [
+          {
+            "title": "3.1 1000 个提交就是一部航母建造史",
+            "anchor": "31-1000",
+            "chars": 1355
+          },
+          {
+            "title": "3.2 设计有来由：RFC → ADR → Agent Notes",
+            "anchor": "32-rfc-adr-agent-notes",
+            "chars": 883
+          },
+          {
+            "title": "3.3 协作有边界：原子提交、一个 PR 一个 worktree",
+            "anchor": "33-pr-worktree",
+            "chars": 628
+          },
+          {
+            "title": "3.4 验收有层次",
+            "anchor": "34",
+            "chars": 225
+          },
+          {
+            "title": "3.5 经验能积累",
+            "anchor": "35",
+            "chars": 192
+          },
+          {
+            "title": "3.6 把\"不好\"挡在项目之外",
+            "anchor": "36",
+            "chars": 2580
+          },
+          {
+            "title": "3.7 排除了坏答案，还没有学会什么是好",
+            "anchor": "37",
+            "chars": 1686
+          },
+          {
+            "title": "3.8 \"蒸馏我自己\"：为什么还没成功",
+            "anchor": "38",
+            "chars": 1129
+          }
+        ]
+      },
+      {
+        "title": "附：官方参考与延伸阅读",
+        "anchor": "_3",
+        "chars": 904,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "附录：课堂未展示的幻灯片",
+        "anchor": "_4",
+        "chars": 119,
+        "imgs": 4,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 暴论与建议：当熟悉的工具开始失效"
+        ],
+        "chars": 4023
+      },
+      {
+        "segs": [
+          "2. 软件的演化：航母不是一天造出来的"
+        ],
+        "chars": 10008
+      },
+      {
+        "segs": [
+          "3. 回到 DeepSeek Harness：从提交历史里学工程"
+        ],
+        "chars": 8726
+      },
+      {
+        "segs": [
+          "附：官方参考与延伸阅读",
+          "附录：课堂未展示的幻灯片"
+        ],
+        "chars": 1023
+      }
+    ]
+  },
+  {
+    "num": "11",
+    "title": "软件质量保障 (1)",
+    "totalChars": 24771,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 492,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_2",
+        "chars": 250,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 从\"能运行\"到\"能驾驭\"",
+        "anchor": "1",
+        "chars": 2205,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "1.1 许愿一艘航母",
+            "anchor": "11",
+            "chars": 449
+          },
+          {
+            "title": "1.2 从还能理解的历史时刻 rebase",
+            "anchor": "12-rebase",
+            "chars": 473
+          },
+          {
+            "title": "1.3 许愿编程的后果：只了解表象",
+            "anchor": "13",
+            "chars": 511
+          },
+          {
+            "title": "1.4 自动化的反讽",
+            "anchor": "14",
+            "chars": 320
+          }
+        ]
+      },
+      {
+        "title": "2. 任何程序员都有\"幻觉\"",
+        "anchor": "2",
+        "chars": 1504,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "2.1 写代码，谁还没手滑过",
+            "anchor": "21",
+            "chars": 396
+          },
+          {
+            "title": "2.2 一段人人都写过的二重循环",
+            "anchor": "22",
+            "chars": 469
+          }
+        ]
+      },
+      {
+        "title": "3. Fault、Error 与 Failure",
+        "anchor": "3-faulterror-failure",
+        "chars": 1450,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "3.1 两个箭头，都不是必然",
+            "anchor": "31",
+            "chars": 293
+          }
+        ]
+      },
+      {
+        "title": "4. Ariane 501：备份也复制了 Bug",
+        "anchor": "4-ariane-501-bug",
+        "chars": 1137,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "4.1 三层拆解",
+            "anchor": "41",
+            "chars": 613
+          },
+          {
+            "title": "4.2 spec 本身就不清楚",
+            "anchor": "42-spec",
+            "chars": 282
+          }
+        ]
+      },
+      {
+        "title": "5. 质量保障的基本方法",
+        "anchor": "5",
+        "chars": 1724,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "5.1 语言能消灭一整类错误",
+            "anchor": "51",
+            "chars": 713
+          },
+          {
+            "title": "5.2 两条箭头：测试与断言",
+            "anchor": "52",
+            "chars": 839
+          }
+        ]
+      },
+      {
+        "title": "6. 测试：\"在我机器上能跑\"到底说明了什么",
+        "anchor": "6",
+        "chars": 1319,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "6.1 你的环境不是别人的环境",
+            "anchor": "61",
+            "chars": 542
+          },
+          {
+            "title": "6.2 package-lock.json：把依赖记下来",
+            "anchor": "62-package-lockjson",
+            "chars": 260
+          }
+        ]
+      },
+      {
+        "title": "7. 同一份程序，不同的运行",
+        "anchor": "7",
+        "chars": 608,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "8. 程序的正确性",
+        "anchor": "8",
+        "chars": 543,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "9. 但是，测试仍然极为有效",
+        "anchor": "9",
+        "chars": 1868,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "9.1 1/n! 与\"蒙对\"的概率",
+            "anchor": "91-1n",
+            "chars": 196
+          },
+          {
+            "title": "9.2 失败的测试才是最有价值的反馈",
+            "anchor": "92",
+            "chars": 629
+          },
+          {
+            "title": "9.3 Agent 也需要运行程序的反馈",
+            "anchor": "93-agent",
+            "chars": 499
+          }
+        ]
+      },
+      {
+        "title": "10. 软件工程中的测试：从局部到用户验收",
+        "anchor": "10",
+        "chars": 1407,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "10.1 四个层次",
+            "anchor": "101",
+            "chars": 639
+          },
+          {
+            "title": "10.2 接口对上了，含义也对上了吗",
+            "anchor": "102",
+            "chars": 260
+          }
+        ]
+      },
+      {
+        "title": "11. 测试用例的设计：从哪里挑输入",
+        "anchor": "11_1",
+        "chars": 711,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "11.1 预期结果也是用例的一部分",
+            "anchor": "111",
+            "chars": 274
+          }
+        ]
+      },
+      {
+        "title": "12. 代码执行过，就对了吗",
+        "anchor": "12",
+        "chars": 1420,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "12.1 覆盖率高不等于正确",
+            "anchor": "121",
+            "chars": 287
+          },
+          {
+            "title": "12.2 许愿一个测试套件",
+            "anchor": "122",
+            "chars": 247
+          },
+          {
+            "title": "12.3 测试工程师走进酒吧",
+            "anchor": "123",
+            "chars": 458
+          }
+        ]
+      },
+      {
+        "title": "13. 把测试变成日常工程",
+        "anchor": "13_1",
+        "chars": 986,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "13.1 stub 与 mock：给依赖找个替身",
+            "anchor": "131-stub-mock",
+            "chars": 487
+          },
+          {
+            "title": "13.2 回归测试与 CI",
+            "anchor": "132-ci",
+            "chars": 329
+          }
+        ]
+      },
+      {
+        "title": "14. 许愿一个 CS:GO，为什么还不够",
+        "anchor": "14-csgo",
+        "chars": 1162,
+        "imgs": 8,
+        "h3": [
+          {
+            "title": "14.1 Agent 的 trajectory",
+            "anchor": "141-agent-trajectory",
+            "chars": 655
+          },
+          {
+            "title": "14.2 一个\"设计问题\"",
+            "anchor": "142",
+            "chars": 192
+          }
+        ]
+      },
+      {
+        "title": "15. 架构决定了质量",
+        "anchor": "15",
+        "chars": 2531,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "15.1 童年回忆里的老游戏",
+            "anchor": "151",
+            "chars": 481
+          },
+          {
+            "title": "15.2 即使做对了所有 practice",
+            "anchor": "152-practice",
+            "chars": 339
+          },
+          {
+            "title": "15.3 为什么喜欢函数式设计",
+            "anchor": "153",
+            "chars": 707
+          },
+          {
+            "title": "15.4 灵光一闪",
+            "anchor": "154",
+            "chars": 534
+          }
+        ]
+      },
+      {
+        "title": "16. 差分测试：让两个实现互相找茬",
+        "anchor": "16",
+        "chars": 2321,
+        "imgs": 5,
+        "h3": [
+          {
+            "title": "16.1 从仙剑奇侠传到 DiffTest",
+            "anchor": "161-difftest",
+            "chars": 1273
+          },
+          {
+            "title": "16.2 分歧之后",
+            "anchor": "162",
+            "chars": 741
+          }
+        ]
+      },
+      {
+        "title": "17. 模糊测试：给输入搜索一点方向",
+        "anchor": "17",
+        "chars": 999,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "18. 一个插拔 SD 卡的小机器人",
+        "anchor": "18-sd",
+        "chars": 1119,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "附：官方参考与延伸阅读",
+        "anchor": "_3",
+        "chars": 735,
+        "imgs": 0,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 从\"能运行\"到\"能驾驭\"",
+          "2. 任何程序员都有\"幻觉\"",
+          "3. Fault、Error 与 Failure"
+        ],
+        "chars": 5901
+      },
+      {
+        "segs": [
+          "4. Ariane 501：备份也复制了 Bug",
+          "5. 质量保障的基本方法",
+          "6. 测试：\"在我机器上能跑\"到底说明了什么",
+          "7. 同一份程序，不同的运行",
+          "8. 程序的正确性"
+        ],
+        "chars": 5331
+      },
+      {
+        "segs": [
+          "9. 但是，测试仍然极为有效",
+          "10. 软件工程中的测试：从局部到用户验收",
+          "11. 测试用例的设计：从哪里挑输入",
+          "12. 代码执行过，就对了吗"
+        ],
+        "chars": 5406
+      },
+      {
+        "segs": [
+          "13. 把测试变成日常工程",
+          "14. 许愿一个 CS:GO，为什么还不够",
+          "15. 架构决定了质量"
+        ],
+        "chars": 4679
+      },
+      {
+        "segs": [
+          "16. 差分测试：让两个实现互相找茬",
+          "17. 模糊测试：给输入搜索一点方向",
+          "18. 一个插拔 SD 卡的小机器人",
+          "附：官方参考与延伸阅读"
+        ],
+        "chars": 5174
+      }
+    ]
+  },
+  {
+    "num": "12",
+    "title": "软件质量保障 (2)",
+    "totalChars": 21751,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 529,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_2",
+        "chars": 164,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 测试背后还是架构",
+        "anchor": "1",
+        "chars": 2705,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "1.1 表面上讲的是测试，实际决定它的是架构",
+            "anchor": "11",
+            "chars": 566
+          },
+          {
+            "title": "1.2 Agent 给出的\"合理\"答案",
+            "anchor": "12-agent",
+            "chars": 881
+          },
+          {
+            "title": "1.3 Registry 与 Repository 要双向核对",
+            "anchor": "13-registry-repository",
+            "chars": 510
+          },
+          {
+            "title": "1.4 弱反馈，以及强化学习里的 tension",
+            "anchor": "14-tension",
+            "chars": 248
+          }
+        ]
+      },
+      {
+        "title": "2. 从\"调试程序\"到\"证明程序\"",
+        "anchor": "2",
+        "chars": 3271,
+        "imgs": 5,
+        "h3": [
+          {
+            "title": "2.1 McCarthy, 1962",
+            "anchor": "21-mccarthy-1962",
+            "chars": 497
+          },
+          {
+            "title": "2.2 要写证明，而写证明很痛苦",
+            "anchor": "22",
+            "chars": 428
+          },
+          {
+            "title": "2.3 Hoare, 1969：计算机程序的公理基础",
+            "anchor": "23-hoare-1969",
+            "chars": 777
+          },
+          {
+            "title": "2.4 程序的性质可以是证明的目标",
+            "anchor": "24",
+            "chars": 581
+          },
+          {
+            "title": "2.5 有点生不逢时",
+            "anchor": "25",
+            "chars": 682
+          }
+        ]
+      },
+      {
+        "title": "3. Everything is a state machine",
+        "anchor": "3-everything-is-a-state-machine",
+        "chars": 952,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "3.1 穷举为什么也能算证明",
+            "anchor": "31",
+            "chars": 506
+          }
+        ]
+      },
+      {
+        "title": "4. 模型、路径与完整证明",
+        "anchor": "4",
+        "chars": 3628,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "4.1 自动售货机的建模",
+            "anchor": "41",
+            "chars": 544
+          },
+          {
+            "title": "4.2 代价：证明的是模型，不是代码",
+            "anchor": "42",
+            "chars": 626
+          },
+          {
+            "title": "4.3 精化映射：一层一层搭上去",
+            "anchor": "43",
+            "chars": 587
+          },
+          {
+            "title": "4.4 符号执行：把搜索延后成解方程",
+            "anchor": "44",
+            "chars": 684
+          },
+          {
+            "title": "4.5 真正疯狂的事情：证明一个编译器",
+            "anchor": "45",
+            "chars": 663
+          },
+          {
+            "title": "4.6 小结：三条路，一堵墙",
+            "anchor": "46",
+            "chars": 453
+          }
+        ]
+      },
+      {
+        "title": "5. Proof Assistant：铁面无私的反馈",
+        "anchor": "5-proof-assistant",
+        "chars": 4055,
+        "imgs": 9,
+        "h3": [
+          {
+            "title": "5.1 为什么需要它：中学数学其实不够严格",
+            "anchor": "51",
+            "chars": 625
+          },
+          {
+            "title": "5.2 证明是一个状态：已知与待证",
+            "anchor": "52",
+            "chars": 248
+          },
+          {
+            "title": "5.3 存在一个，与任意一个",
+            "anchor": "53",
+            "chars": 614
+          },
+          {
+            "title": "5.4 证明栈",
+            "anchor": "54",
+            "chars": 351
+          },
+          {
+            "title": "5.5 人类文明的高光时刻：Curry–Howard",
+            "anchor": "55-curryhoward",
+            "chars": 713
+          },
+          {
+            "title": "5.6 三个最基本的证明，翻译成程序",
+            "anchor": "56",
+            "chars": 714
+          },
+          {
+            "title": "5.7 为什么这么好的东西没人学",
+            "anchor": "57",
+            "chars": 535
+          }
+        ]
+      },
+      {
+        "title": "6. 当 proof 也变成一种 tax",
+        "anchor": "6-proof-tax",
+        "chars": 2195,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "6.1 那个烂尾的 conjecture",
+            "anchor": "61-conjecture",
+            "chars": 421
+          },
+          {
+            "title": "6.2 不属于我的力量",
+            "anchor": "62",
+            "chars": 466
+          },
+          {
+            "title": "6.3 形式化方法最好的时代",
+            "anchor": "63",
+            "chars": 841
+          },
+          {
+            "title": "6.4 但是，证明语言不是为程序设计的",
+            "anchor": "64",
+            "chars": 399
+          }
+        ]
+      },
+      {
+        "title": "7. 证了个寂寞：形式化也要能执行、能测试",
+        "anchor": "7",
+        "chars": 1299,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "7.1 反例：那个\"证了个寂寞\"的 P≠NP",
+            "anchor": "71-pnp",
+            "chars": 265
+          },
+          {
+            "title": "7.2 怎么防止证了个寂寞",
+            "anchor": "72",
+            "chars": 604
+          }
+        ]
+      },
+      {
+        "title": "8. 携带证明的软件",
+        "anchor": "8",
+        "chars": 1491,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "8.1 顺手吐槽：PL 与 OS 的鄙视链",
+            "anchor": "81-pl-os",
+            "chars": 308
+          }
+        ]
+      },
+      {
+        "title": "9. There Is No Silver Bullet",
+        "anchor": "9-there-is-no-silver-bullet",
+        "chars": 1704,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "9.1 形式化的价值在哪里",
+            "anchor": "91",
+            "chars": 377
+          },
+          {
+            "title": "9.2 Autoformalization 的困难案例",
+            "anchor": "92-autoformalization",
+            "chars": 587
+          },
+          {
+            "title": "9.3 一个暴论：System II 是 fully rational 的",
+            "anchor": "93-system-ii-fully-rational",
+            "chars": 463
+          }
+        ]
+      },
+      {
+        "title": "附：官方参考与延伸阅读",
+        "anchor": "_3",
+        "chars": 1908,
+        "imgs": 0,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 测试背后还是架构",
+          "2. 从\"调试程序\"到\"证明程序\""
+        ],
+        "chars": 6669
+      },
+      {
+        "segs": [
+          "3. Everything is a state machine",
+          "4. 模型、路径与完整证明"
+        ],
+        "chars": 4580
+      },
+      {
+        "segs": [
+          "5. Proof Assistant：铁面无私的反馈"
+        ],
+        "chars": 4055
+      },
+      {
+        "segs": [
+          "6. 当 proof 也变成一种 tax",
+          "7. 证了个寂寞：形式化也要能执行、能测试",
+          "8. 携带证明的软件"
+        ],
+        "chars": 4985
+      },
+      {
+        "segs": [
+          "9. There Is No Silver Bullet",
+          "附：官方参考与延伸阅读"
+        ],
+        "chars": 3612
+      }
+    ]
+  },
+  {
+    "num": "13",
+    "title": "软件分析工具",
+    "totalChars": 25166,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 414,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_2",
+        "chars": 116,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 软件工程也在改进“改进的方法”",
+        "anchor": "1",
+        "chars": 2445,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "1.1 Intent、spec 与 implementation 之间天然有距离",
+            "anchor": "11-intentspec-implementation",
+            "chars": 719
+          },
+          {
+            "title": "1.2 经验、流程和工具是彼此连接的三层",
+            "anchor": "12",
+            "chars": 675
+          },
+          {
+            "title": "1.3 软件分析工具把软件当作自己的输入",
+            "anchor": "13",
+            "chars": 637
+          },
+          {
+            "title": "1.4 人类 RSI：工具改进生产工具的过程",
+            "anchor": "14-rsi",
+            "chars": 380
+          }
+        ]
+      },
+      {
+        "title": "2. 把程序当作数学对象",
+        "anchor": "2",
+        "chars": 3835,
+        "imgs": 7,
+        "h3": [
+          {
+            "title": "2.1 生成式 AI 以前，规则必须先由人写清楚",
+            "anchor": "21-ai",
+            "chars": 673
+          },
+          {
+            "title": "2.2 程序执行可以被描述为状态迁移",
+            "anchor": "22",
+            "chars": 529
+          },
+          {
+            "title": "2.3 测试、分析和验证回答不同的问题",
+            "anchor": "23",
+            "chars": 975
+          },
+          {
+            "title": "2.4 Rice 定理划出通用分析器的边界",
+            "anchor": "24-rice",
+            "chars": 882
+          },
+          {
+            "title": "2.5 软件分析靠可解释的取舍变得可用",
+            "anchor": "25",
+            "chars": 299
+          }
+        ]
+      },
+      {
+        "title": "3. 每种工具保留什么，又舍弃什么",
+        "anchor": "3",
+        "chars": 5772,
+        "imgs": 7,
+        "h3": [
+          {
+            "title": "3.1 类型系统：用类型信息排除一类错误",
+            "anchor": "31",
+            "chars": 843
+          },
+          {
+            "title": "3.2 Linter：把团队约定写成规则",
+            "anchor": "32-linter",
+            "chars": 802
+          },
+          {
+            "title": "3.3 抽象解释：用近似状态覆盖更多执行",
+            "anchor": "33",
+            "chars": 802
+          },
+          {
+            "title": "3.4 测试覆盖率：先定义“覆盖”才有度量",
+            "anchor": "34",
+            "chars": 795
+          },
+          {
+            "title": "3.5 Fuzzing、性质测试与蜕变测试",
+            "anchor": "35-fuzzing",
+            "chars": 881
+          },
+          {
+            "title": "3.6 模型检验、符号执行和定理证明",
+            "anchor": "36",
+            "chars": 816
+          },
+          {
+            "title": "3.7 工具结果如何累积成信心和反馈",
+            "anchor": "37",
+            "chars": 406
+          }
+        ]
+      },
+      {
+        "title": "4. 把程序看作人类活动的样本",
+        "anchor": "4",
+        "chars": 2681,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "4.1 传统分析只看形式，代码里却留下了上下文",
+            "anchor": "41",
+            "chars": 756
+          },
+          {
+            "title": "4.2 移除名称之后，逻辑相同却难以判断意图",
+            "anchor": "42",
+            "chars": 501
+          },
+          {
+            "title": "4.3 名称和上下文让同一逻辑变得可质疑",
+            "anchor": "43",
+            "chars": 682
+          },
+          {
+            "title": "4.4 为什么 AI 时代仍然需要软件",
+            "anchor": "44-ai",
+            "chars": 314
+          }
+        ]
+      },
+      {
+        "title": "5. 非形式化验证：让“我觉得不对”变成证据",
+        "anchor": "5",
+        "chars": 2101,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "5.1 检查执行轨迹能否对齐意图",
+            "anchor": "51",
+            "chars": 620
+          },
+          {
+            "title": "5.2 让模型提出怀疑，让程序给出证据",
+            "anchor": "52",
+            "chars": 786
+          },
+          {
+            "title": "5.3 “非形式化”不等于有数学保证",
+            "anchor": "53",
+            "chars": 261
+          }
+        ]
+      },
+      {
+        "title": "6. 策略交给模型，机制仍然关键",
+        "anchor": "6",
+        "chars": 2137,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "6.1 Heuristics、Policy 和 Mechanism 的角色变化",
+            "anchor": "61-heuristicspolicy-mechanism",
+            "chars": 798
+          },
+          {
+            "title": "6.2 从系统日志中学习行为的常见模式",
+            "anchor": "62",
+            "chars": 761
+          },
+          {
+            "title": "6.3 从异常检测走向 informal semantics",
+            "anchor": "63-informal-semantics",
+            "chars": 298
+          }
+        ]
+      },
+      {
+        "title": "7. 软件视图、文档与工具的未来",
+        "anchor": "7",
+        "chars": 2694,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "7.1 调试器可以把数据结构投射成图",
+            "anchor": "71",
+            "chars": 736
+          },
+          {
+            "title": "7.2 让模型按任务组织软件视图",
+            "anchor": "72",
+            "chars": 587
+          },
+          {
+            "title": "7.3 “No Doc”不是没有文档，而是不维护过期副本",
+            "anchor": "73-no-doc",
+            "chars": 669
+          },
+          {
+            "title": "7.4 软件生成还要面对语义正确的问题",
+            "anchor": "74",
+            "chars": 297
+          }
+        ]
+      },
+      {
+        "title": "8. 让架构也获得反馈",
+        "anchor": "8",
+        "chars": 2839,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "8.1 初始架构会影响后续每一次修改",
+            "anchor": "81",
+            "chars": 591
+          },
+          {
+            "title": "8.2 Parnas 的模块化思想关注变化传播",
+            "anchor": "82-parnas",
+            "chars": 616
+          },
+          {
+            "title": "8.3 在隔离分支里演练下一项需求",
+            "anchor": "83",
+            "chars": 587
+          },
+          {
+            "title": "8.4 用软件改进软件，还要保留人的判断",
+            "anchor": "84",
+            "chars": 628
+          }
+        ]
+      },
+      {
+        "title": "附：官方参考与延伸阅读",
+        "anchor": "_3",
+        "chars": 701,
+        "imgs": 0,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 软件工程也在改进“改进的方法”",
+          "2. 把程序当作数学对象"
+        ],
+        "chars": 6810
+      },
+      {
+        "segs": [
+          "3. 每种工具保留什么，又舍弃什么"
+        ],
+        "chars": 5772
+      },
+      {
+        "segs": [
+          "4. 把程序看作人类活动的样本",
+          "5. 非形式化验证：让“我觉得不对”变成证据"
+        ],
+        "chars": 4782
+      },
+      {
+        "segs": [
+          "6. 策略交给模型，机制仍然关键",
+          "7. 软件视图、文档与工具的未来"
+        ],
+        "chars": 4831
+      },
+      {
+        "segs": [
+          "8. 让架构也获得反馈",
+          "附：官方参考与延伸阅读"
+        ],
+        "chars": 3540
+      }
+    ]
+  },
+  {
+    "num": "14",
+    "title": "软件发布与运维",
+    "totalChars": 21227,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 515,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_1",
+        "chars": 143,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 开篇：当数学难题也被许愿",
+        "anchor": "1",
+        "chars": 4891,
+        "imgs": 9,
+        "h3": [
+          {
+            "title": "1.1 从 permanent 到 determinant：一夜之间被推翻的猜想",
+            "anchor": "11-permanent-determinant",
+            "chars": 798
+          },
+          {
+            "title": "1.2 一个物理学家发明的算法",
+            "anchor": "12",
+            "chars": 327
+          },
+          {
+            "title": "1.3 黎曼猜想、\"魔法师\"与品味",
+            "anchor": "13",
+            "chars": 1135
+          },
+          {
+            "title": "1.4 做题家之死：评价的尺子又换了一把",
+            "anchor": "14",
+            "chars": 335
+          },
+          {
+            "title": "1.5 群论还会被发明吗",
+            "anchor": "15",
+            "chars": 857
+          },
+          {
+            "title": "1.6 蒸馏你自己：把品味写成可以打分的 prompt",
+            "anchor": "16-prompt",
+            "chars": 1215
+          }
+        ]
+      },
+      {
+        "title": "2. 发布：从把二进制拷给别人说起",
+        "anchor": "2",
+        "chars": 2951,
+        "imgs": 6,
+        "h3": [
+          {
+            "title": "2.1 最朴素的发布",
+            "anchor": "21",
+            "chars": 519
+          },
+          {
+            "title": "2.2 更早的发布：把源码印在书上",
+            "anchor": "22",
+            "chars": 380
+          },
+          {
+            "title": "2.3 软盘时代已经开始考虑部署细节",
+            "anchor": "23",
+            "chars": 394
+          },
+          {
+            "title": "2.4 今天说\"支持 PC\"，到底支持谁",
+            "anchor": "24-pc",
+            "chars": 604
+          },
+          {
+            "title": "2.5 模型为什么默认给你一个网页",
+            "anchor": "25",
+            "chars": 283
+          },
+          {
+            "title": "2.6 需求一变，发布面就变",
+            "anchor": "26",
+            "chars": 620
+          }
+        ]
+      },
+      {
+        "title": "3. GitHub Release：只托管源代码",
+        "anchor": "3-github-release",
+        "chars": 1363,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "3.1 为什么产物不进仓库",
+            "anchor": "31",
+            "chars": 353
+          },
+          {
+            "title": "3.2 一次真实的发布：Codex 的一天",
+            "anchor": "32-codex",
+            "chars": 526
+          },
+          {
+            "title": "3.3 校验和与签名：你下载的那 100MB 到底对不对",
+            "anchor": "33-100mb",
+            "chars": 193
+          },
+          {
+            "title": "3.4 现在这一切都能许愿，但你得先有概念",
+            "anchor": "34",
+            "chars": 166
+          }
+        ]
+      },
+      {
+        "title": "4. 部署：从 LAMP 到许愿一个 nginx",
+        "anchor": "4-lamp-nginx",
+        "chars": 2916,
+        "imgs": 10,
+        "h3": [
+          {
+            "title": "4.1 localhost:3000 的笑话",
+            "anchor": "41-localhost3000",
+            "chars": 773
+          },
+          {
+            "title": "4.2 LAMP：上一个时代的标准答案",
+            "anchor": "42-lamp",
+            "chars": 217
+          },
+          {
+            "title": "4.3 现场许愿：让校内的同学能访问",
+            "anchor": "43",
+            "chars": 312
+          },
+          {
+            "title": "4.4 上线那一秒，你就开始为它负责",
+            "anchor": "44",
+            "chars": 266
+          },
+          {
+            "title": "4.5 HTTPS、自签名证书与信任链",
+            "anchor": "45-https",
+            "chars": 572
+          },
+          {
+            "title": "4.6 验收标准：掌控\"不属于自己的力量\"",
+            "anchor": "46",
+            "chars": 325
+          },
+          {
+            "title": "4.7 GPT Store 式的发布：只为 token 付费",
+            "anchor": "47-gpt-store-token",
+            "chars": 340
+          }
+        ]
+      },
+      {
+        "title": "5. 运维：世界上已经有一个版本在跑",
+        "anchor": "5",
+        "chars": 3422,
+        "imgs": 5,
+        "h3": [
+          {
+            "title": "5.1 运维的对象，是\"已经在运行的软件\"",
+            "anchor": "51",
+            "chars": 607
+          },
+          {
+            "title": "5.2 给数据库加一个字段：渐进式迁移",
+            "anchor": "52",
+            "chars": 1306
+          },
+          {
+            "title": "5.3 架构决定能不能\"在线换血\"",
+            "anchor": "53",
+            "chars": 757
+          },
+          {
+            "title": "5.4 performance bug：选课系统又崩了",
+            "anchor": "54-performance-bug",
+            "chars": 477
+          },
+          {
+            "title": "5.5 运维要背的锅",
+            "anchor": "55",
+            "chars": 194
+          }
+        ]
+      },
+      {
+        "title": "6. 配置即运维：nginx 里的手艺",
+        "anchor": "6-nginx",
+        "chars": 2033,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "6.1 worker 与 CPU：一个没有标准答案的问题",
+            "anchor": "61-worker-cpu",
+            "chars": 471
+          },
+          {
+            "title": "6.2 压缩：一个 CPU 与带宽的交换",
+            "anchor": "62-cpu",
+            "chars": 380
+          },
+          {
+            "title": "6.3 缓存、超时，以及\"到底该等多久\"",
+            "anchor": "63",
+            "chars": 936
+          }
+        ]
+      },
+      {
+        "title": "7. SRE：为别人的 bug 负责",
+        "anchor": "7-sre-bug",
+        "chars": 1767,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "7.1 \"keep the site up\"",
+            "anchor": "71-keep-the-site-up",
+            "chars": 699
+          },
+          {
+            "title": "7.2 灰度发布：先给 1% 的人",
+            "anchor": "72-1",
+            "chars": 508
+          },
+          {
+            "title": "7.3 用行为数据判断\"这个功能好不好\"",
+            "anchor": "73",
+            "chars": 411
+          }
+        ]
+      },
+      {
+        "title": "8. 给想做产品的人：从室友到 SRE",
+        "anchor": "8-sre",
+        "chars": 966,
+        "imgs": 0,
+        "h3": [
+          {
+            "title": "8.1 早期用户是死忠粉",
+            "anchor": "81",
+            "chars": 465
+          },
+          {
+            "title": "8.2 什么时候才需要一个 SRE",
+            "anchor": "82-sre",
+            "chars": 245
+          }
+        ]
+      },
+      {
+        "title": "9. 附：官方参考与延伸阅读",
+        "anchor": "9",
+        "chars": 1018,
+        "imgs": 0,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 开篇：当数学难题也被许愿"
+        ],
+        "chars": 5549
+      },
+      {
+        "segs": [
+          "2. 发布：从把二进制拷给别人说起",
+          "3. GitHub Release：只托管源代码"
+        ],
+        "chars": 4314
+      },
+      {
+        "segs": [
+          "4. 部署：从 LAMP 到许愿一个 nginx",
+          "5. 运维：世界上已经有一个版本在跑"
+        ],
+        "chars": 6338
+      },
+      {
+        "segs": [
+          "6. 配置即运维：nginx 里的手艺",
+          "7. SRE：为别人的 bug 负责",
+          "8. 给想做产品的人：从室友到 SRE",
+          "9. 附：官方参考与延伸阅读"
+        ],
+        "chars": 5784
+      }
+    ]
+  },
+  {
+    "num": "15",
+    "title": "开源软件生态",
+    "totalChars": 16740,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 708,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_1",
+        "chars": 103,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 开篇：今天的\"理所应当\"",
+        "anchor": "1",
+        "chars": 516,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "2. 从电脑城的光盘到开源的底座",
+        "anchor": "2",
+        "chars": 5219,
+        "imgs": 9,
+        "h3": [
+          {
+            "title": "2.1 软件天生\"自由\"",
+            "anchor": "21",
+            "chars": 293
+          },
+          {
+            "title": "2.2 一封抱怨信，与一套\"共产主义的软件\"",
+            "anchor": "22",
+            "chars": 1623
+          },
+          {
+            "title": "2.3 GNU 未竟的内核，与 Linux 的横空出世",
+            "anchor": "23-gnu-linux",
+            "chars": 890
+          },
+          {
+            "title": "2.4 一层底座托起一层应用",
+            "anchor": "24",
+            "chars": 1586
+          }
+        ]
+      },
+      {
+        "title": "3. 浏览器怎样成了新的\"操作系统\"",
+        "anchor": "3",
+        "chars": 1880,
+        "imgs": 5,
+        "h3": [
+          {
+            "title": "3.1 软件运行的地方变了",
+            "anchor": "31",
+            "chars": 519
+          },
+          {
+            "title": "3.2 勾掉一项待办，页面上有几处要变？",
+            "anchor": "32",
+            "chars": 355
+          },
+          {
+            "title": "3.3 Agent 时代的应用范式",
+            "anchor": "33-agent",
+            "chars": 398
+          }
+        ]
+      },
+      {
+        "title": "4. 免费拿来的代码，谁来维持秩序",
+        "anchor": "4",
+        "chars": 1936,
+        "imgs": 5,
+        "h3": [
+          {
+            "title": "4.1 一个库，下游要知道什么",
+            "anchor": "41",
+            "chars": 546
+          },
+          {
+            "title": "4.2 装个包，也换了一套默契",
+            "anchor": "42",
+            "chars": 538
+          },
+          {
+            "title": "4.3 JavaScript 为什么能同时装两个版本的包",
+            "anchor": "43-javascript",
+            "chars": 288
+          }
+        ]
+      },
+      {
+        "title": "5. 当贡献成了考核指标",
+        "anchor": "5",
+        "chars": 2500,
+        "imgs": 5,
+        "h3": [
+          {
+            "title": "5.1 刷 PR、刷 star，与\"硬交补丁\"的论文",
+            "anchor": "51-pr-star",
+            "chars": 718
+          },
+          {
+            "title": "5.2 简历上的 Maintainer，问什么能问出来",
+            "anchor": "52-maintainer",
+            "chars": 395
+          },
+          {
+            "title": "5.3 另一种真正的 hack：XZ 后门",
+            "anchor": "53-hackxz",
+            "chars": 539
+          },
+          {
+            "title": "5.4 让这件事露馅的，是半秒",
+            "anchor": "54",
+            "chars": 446
+          }
+        ]
+      },
+      {
+        "title": "6. 从原型到产品：社区里的大玩家",
+        "anchor": "6",
+        "chars": 1206,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "6.1 把一台 Kindle 逆向成产品设计文档",
+            "anchor": "61-kindle",
+            "chars": 576
+          }
+        ]
+      },
+      {
+        "title": "7. 当一个人也值得拥有一个产品",
+        "anchor": "7",
+        "chars": 2789,
+        "imgs": 8,
+        "h3": [
+          {
+            "title": "7.1 Wish Coding Lab：最有价值的规格来自玩过一局之后",
+            "anchor": "71-wish-coding-lab",
+            "chars": 508
+          },
+          {
+            "title": "7.2 飞轮已经转起来了",
+            "anchor": "72",
+            "chars": 930
+          }
+        ]
+      },
+      {
+        "title": "附：官方参考与延伸阅读",
+        "anchor": "_2",
+        "chars": 774,
+        "imgs": 0,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 开篇：今天的\"理所应当\"",
+          "2. 从电脑城的光盘到开源的底座"
+        ],
+        "chars": 6546
+      },
+      {
+        "segs": [
+          "3. 浏览器怎样成了新的\"操作系统\"",
+          "4. 免费拿来的代码，谁来维持秩序"
+        ],
+        "chars": 3816
+      },
+      {
+        "segs": [
+          "5. 当贡献成了考核指标",
+          "6. 从原型到产品：社区里的大玩家"
+        ],
+        "chars": 3706
+      },
+      {
+        "segs": [
+          "7. 当一个人也值得拥有一个产品",
+          "附：官方参考与延伸阅读"
+        ],
+        "chars": 3563
+      }
+    ]
+  }
+]

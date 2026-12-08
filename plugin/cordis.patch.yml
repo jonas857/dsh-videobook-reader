@@ -1,0 +1,3 @@
+- insert:
+    - id: videobook-reader
+      name: '@local/videobook-reader'
