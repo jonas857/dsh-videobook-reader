@@ -1,0 +1,79 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Build & quality gates
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: tools/qa-smoke/package-lock.json
+
+      - name: Install smoke-test dependencies
+        run: npm ci
+        working-directory: tools/qa-smoke
+
+      - name: Rebuild client bundle from content
+        run: node tools/build-client.mjs
+
+      - name: Verify generated client.js is up to date
+        run: git diff --exit-code -- plugin/client.js
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check plugin/index.js
+          node --check plugin/client.js
+
+      - name: Validate learning slices
+        run: node tools/validate-slices.mjs
+
+      - name: Validate mermaid diagrams
+        run: node tools/mermaid-test.mjs
+
+      - name: Render smoke test
+        run: node tools/qa-smoke/render-smoke.cjs
+
+  package:
+    name: Package distributable (Windows)
+    runs-on: windows-latest
+    needs: verify
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: tools/qa-smoke/package-lock.json
+
+      - name: Install smoke-test dependencies
+        run: npm ci
+        working-directory: tools/qa-smoke
+
+      - name: Build distribution zip
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File tools/package-release.ps1
+
+      - name: Upload distribution
+        uses: actions/upload-artifact@v4
+        with:
+          name: dsh-videobook-reader
+          path: |
+            dist/*.zip
+            dist/*.sha256
+          if-no-files-found: error

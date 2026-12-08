@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output and release artifacts (published under GitHub Releases)
+dist/
+
+# Generated smoke-test page
+artifacts/smoke-render.html
+
+# Content snapshots and backups (the canonical data is content/book.json)
+content/*.bak
+content/book.prev-*.json
+
+# Local scratch that is not part of the project
+codex-image*
+codex-image-test/
+_research/
+
+# OS / editor / logs
+.DS_Store
+Thumbs.db
+*.log
+*.map
