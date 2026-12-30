@@ -42,7 +42,7 @@ const SLICES = /*__SLICES_JSON__*/ {};
       zh: {
             "nav.label": "生成式软件工程",
             "reader.title": "生成式软件工程",
-            "reader.subtitle": "课程电子书 · 15 章",
+            "reader.subtitle": "课程电子书 · 18 章",
             "nav.toc": "目录",
             "nav.search": "全文搜索",
             "search.placeholder": "搜索全书…",
@@ -166,7 +166,7 @@ const SLICES = /*__SLICES_JSON__*/ {};
       en: {
             "nav.label": "Generative SE",
             "reader.title": "Generative Software Engineering",
-            "reader.subtitle": "Course video book · 15 chapters",
+            "reader.subtitle": "Course video book · 18 chapters",
             "nav.toc": "Contents",
             "nav.search": "Search",
             "search.placeholder": "Search the whole book…",
@@ -3318,4 +3318,3 @@ const SLICES = /*__SLICES_JSON__*/ {};
     };
   },
 });
-

@@ -7,13 +7,13 @@
 把 <https://linbol.top/videobook/> 这门课的**正书页面**（`book.html`）做成 DeepSeek Harness 里的整页阅读器：
 章节目录、小节大纲、全文检索、划词高亮、书签、笔记，以及**直接在阅读器里向当前会话的 Agent 提问**。
 
-> 内容源是每章的 `book.html`（作者整理过的正文：简体、带标题层级、**588 张上课截图**、代码块，
+> 内容源是每章的 `book.html`（作者整理过的正文：简体、带标题层级、**661 张上课截图**、代码块，
 > 每张截图还带「回到原视频 (hh:mm:ss)」的 B 站时间戳链接），不是字幕稿。
 
 ## 安装（给同学）
 
 1. 从 [Releases](https://github.com/jonas857/dsh-videobook-reader/releases/latest) 下载最新的
-   `dsh-videobook-reader-1.3.0.zip`（本地构建时也可以用 `dist/` 里的同名文件），解压到任意目录
+   `dsh-videobook-reader-1.4.0.zip`（本地构建时也可以用 `dist/` 里的同名文件），解压到任意目录
 2. 在 DSH 里执行（路径换成你的解压目录）：
    ```
    plugin_manager install_bundle target=<解压目录>\plugin
@@ -34,8 +34,8 @@ plugin_manager remove_bundle target=@local/videobook-reader
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File tools/package-release.ps1
-# → dist/dsh-videobook-reader-1.3.0.zip
-# → dist/dsh-videobook-reader-1.3.0.zip.sha256
+# → dist/dsh-videobook-reader-1.4.0.zip
+# → dist/dsh-videobook-reader-1.4.0.zip.sha256
 ```
 
 脚本按顺序做这几件事：
@@ -71,7 +71,7 @@ powershell -ExecutionPolicy Bypass -File tools/package-release.ps1
 ```
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │ SE  生成式软件工程          搜索全书…    A-  A+  ▯  ⋯                        │
-│     课程电子书 · 15 章                                                       │
+│     课程电子书 · 18 章                                                       │
 ├──────────┬───────────────────────────────────────────────┬──────────────────┤
 │ 目录     │ 第 01 章  19529 字  约 49 分钟  25 张截图      │  笔记 书签 提问   │
 │ 01 ●     │ ───────────────────────────────────────       │ ──────────────── │
@@ -96,14 +96,14 @@ powershell -ExecutionPolicy Bypass -File tools/package-release.ps1
 
 | 功能 | 用法 |
 |---|---|
-| 章节目录 | 左栏 15 章（**312px 宽，章名 14px**），带阅读进度条；当前章展开**小节大纲**（h2/h3，13px，点击跳转） |
-| 学习切片 | 全书切成 **89 片**（每片 6–16 分钟，在 h2/h3 叙事边界切分，附一句话导读与本片术语表）；目录栏「切片/小节」切换，每片带完成状态（·/▶/✓），章顶部显示「本章 N 片 · 已完成 x」和「继续学习」直达第一片未完成 |
+| 章节目录 | 左栏 18 章（**312px 宽，章名 14px**），带阅读进度条；当前章展开**小节大纲**（h2/h3，13px，点击跳转） |
+| 学习切片 | 全书切成 **107 片**（每片 6–16 分钟，在 h2/h3 叙事边界切分，附一句话导读与本片术语表）；目录栏「切片/小节」切换，每片带完成状态（·/▶/✓），章顶部显示「本章 N 片 · 已完成 x」和「继续学习」直达第一片未完成 |
 | 切片自测 | 每片末尾 3 道题：**辨析选择**（干扰项=典型误解，即时判分+解析出处）→ **应用迁移**（把概念用到新场景）→ **开放大题**（写下答案，对照参考思路与 3–5 条评分要点自评，或一键「让助教批改」发到读书问答会话）；答完全部解锁「完成本切片」，进度与答案草稿存本地并随导出备份 |
 | 术语表 | 每片片头可展开「本片术语」，正文里出现的专业词汇配大白话解释 |
 | 文内目录 | 正文里的「目录」列表与所有 `#锚点` 链接都可点，直接跳到那一节 |
-| 全文检索 | 顶栏搜索框跨 15 章检索（6343 个块），点结果跳到该段并闪烁定位 |
-| 上课截图 | 588 张截图逐节嵌入，带图注；点击放大（灯箱），图注里的「回到原视频」直链 B 站时间点 |
-| 架构图 | 书里 **93 个 mermaid 流程图**（TD/LR/BT、菱形判断、虚线、带标签的边、subgraph、自定义配色）由内置轻量渲染器画成 SVG，不再显示代码 |
+| 全文检索 | 顶栏搜索框跨 18 章检索（7240 个块），点结果跳到该段并闪烁定位 |
+| 上课截图 | 661 张截图逐节嵌入，带图注；点击放大（灯箱），图注里的「回到原视频」直链 B 站时间点 |
+| 架构图 | 书里 **101 个 mermaid 流程图**（TD/LR/BT、菱形判断、虚线、带标签的边、subgraph、自定义配色）由内置轻量渲染器画成 SVG，不再显示代码 |
 | 划词高亮 | 选中正文 → 浮条选颜色（黄/绿/蓝/粉） |
 | 写笔记 | 选中正文 → 「写笔记」，笔记挂在原文范围上；也可点段落右侧圆点为整段写笔记 |
 | 书签 | 书签页签「加书签」（记住当前段落），或点段落圆点 |
@@ -126,7 +126,7 @@ powershell -ExecutionPolicy Bypass -File tools/package-release.ps1
 > 为什么不做 Host 侧持久化：手写的 DSH bundle 客户端半边**不支持自定义 RPC**（`ctx.remote` 的命名空间只能由
 > typert 构建期代码生成），所以插件 UI 无法直连自己的 Host 半边。证据见 [research/api-findings.md](research/api-findings.md) Q5/Q9。
 
-截图**不内嵌**（单张 300–400 KB，588 张约 200 MB）：正文里存绝对 URL，页面按需加载；
+截图**不内嵌**（单张 300–400 KB，661 张约 220 MB）：正文里存绝对 URL，页面按需加载；
 Host 半边另外注册了一个同源代理 `/videobook-assets?u=…`（带 96 MB LRU 缓存、只放行 `linbol.top/videobook/`），
 **重启 DSH 后生效**；未生效时客户端自动回退到直连原图，再失败则显示「在原站打开」链接。
 
@@ -140,11 +140,11 @@ plugin/                     ← 安装进 DSH 的 bundle 包
   package.json              dsh.bundle.patch + dsh.client（web）
   cordis.patch.yml          insert videobook-reader 行
   index.js                  Host 半边：截图同源代理（客户端可无它工作）
-  client.js                 ← 由 tools 生成，勿手改（内嵌 15 章正文结构）
+  client.js                 ← 由 tools 生成，勿手改（内嵌 18 章正文结构）
   locale/en.json zh.json    Plugin Manager 里显示的标题与描述
   icon.svg                  侧栏图标（原创 SVG）
 tools/
-  fetch-course.mjs          抓 15 个 book.html → 解析成结构化 blocks → content/book.json
+  fetch-course.mjs          抓 18 个 book.html → 解析成结构化 blocks → content/book.json
   client.template.js        客户端 UI 源码（手写，含正文数据占位）
   build-client.mjs          把 content/book.json + content/slices + src/mermaid.mjs 内嵌进 plugin/client.js
   build-info.mjs            给分发包生成 BUILD-INFO.json（章节/块/图/切片计数、构建时间与来源）
@@ -154,15 +154,15 @@ tools/
   quiz-prompt.md            出题提示词模板（规范依据 research/question-quality.md）
   qa-shots.mjs              无头 Chromium + CDP 截图（视觉验收，零依赖）
   qa-smoke/render-smoke.cjs Node 端 renderToString 冒烟测试（防白屏回归）
-  mermaid-test.mjs          对全书 93 个图跑解析/布局不变量检查（`--sketch N` 可打印几何）
+  mermaid-test.mjs          对全书 101 个图跑解析/布局不变量检查（`--sketch N` 可打印几何）
   mermaid-scan.mjs          统计书里用到的 mermaid 语法子集
   ui-drive.ps1 / ui-shot.ps1 桌面端点击/滚轮/截图助手（视觉验收用）
   package-release.ps1       打 dist/*.zip 分发包（重建 client、质量门、校验和、校验 zip 条目）
 src/
   mermaid.mjs               mermaid 子集渲染器：解析 → 分层布局 → 几何（被内联进 client.js）
 content/
-  book.json                 15 章结构化正文：6343 块（含 588 图）/ 363,698 字
-  slices/chNN.json          89 个学习切片：边界 anchor、导读、术语表、每片 3 道自测题
+  book.json                 18 章结构化正文：7240 块（含 661 图）/ 438,551 字
+  slices/chNN.json          107 个学习切片：边界 anchor、导读、术语表、每片 3 道自测题
   slice-analysis.json       章节 h2/h3 结构与字数分析（切片设计底稿）
   export/chNN.md            带 anchor 标记的逐章可读导出（切片/出题工作底稿）
   course.json, index.json   上一版（字幕稿）数据，保留供对照
@@ -180,7 +180,7 @@ artifacts/
 ## 内容更新 / 重新构建
 
 ```powershell
-node tools/fetch-course.mjs    # 1) 重新抓 book.html，解析成 content/book.json（约 15 次请求）
+node tools/fetch-course.mjs    # 1) 重新抓 book.html，解析成 content/book.json（约 18 次请求）
 node tools/mermaid-test.mjs    # 2) 校验 src/mermaid.mjs（改过渲染器才需要）
 node tools/build-client.mjs    # 3) 内嵌正文 + mermaid 渲染器进 plugin/client.js
 node --check plugin/client.js  # 4) 语法校验
@@ -213,9 +213,11 @@ plugin_manager remove_bundle   target=@local/videobook-reader
 
 ## 更新记录
 
-完整版本历史见 [CHANGELOG.md](CHANGELOG.md)，当前版本 **1.3.0**（2026-12-08）。
+完整版本历史见 [CHANGELOG.md](CHANGELOG.md)，当前版本 **1.4.0**（2026-12-30）。
 
-1.0.0 → 1.3.0 共用 localStorage 键 `dsh.videobook.reader.v5`，覆盖安装不会丢笔记、书签和阅读进度。
+1.3.0 → 1.4.0 新增第 16–18 章正文与 18 个学习切片（全书 107 片），前 15 章正文未变。
+
+1.0.0 → 1.4.0 共用 localStorage 键 `dsh.videobook.reader.v5`，覆盖安装不会丢笔记、书签和阅读进度。
 笔记/高亮/书签按「章 + 块序号」定位，本次正文更新（块序号不变）不会让已有笔记错位。
 
 ## 已知限制

@@ -1,6 +1,6 @@
 {
   "name": "@local/videobook-reader",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "private": true,
   "type": "module",
   "description": "Read the Generative Software Engineering video book inside DSH with highlights, notes, bookmarks and an isolated Q&A panel.",

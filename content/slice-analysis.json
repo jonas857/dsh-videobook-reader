@@ -5162,5 +5162,880 @@
         "chars": 3563
       }
     ]
+  },
+  {
+    "num": "16",
+    "title": "软件工程的未来",
+    "totalChars": 30606,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 1083,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_1",
+        "chars": 327,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 开篇：站在 anyone can build anything 的十字路口",
+        "anchor": "1-anyone-can-build-anything",
+        "chars": 1626,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "1.1 一个小朋友的电子宠物",
+            "anchor": "11",
+            "chars": 737
+          },
+          {
+            "title": "1.2 冒了头的东西，就一定会来",
+            "anchor": "12",
+            "chars": 439
+          }
+        ]
+      },
+      {
+        "title": "2. 软件是复杂性的容器",
+        "anchor": "2",
+        "chars": 1414,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "2.1 程序与软件",
+            "anchor": "21",
+            "chars": 383
+          },
+          {
+            "title": "2.2 对齐为什么难",
+            "anchor": "22",
+            "chars": 375
+          },
+          {
+            "title": "2.3 有了验收标准，就能收敛",
+            "anchor": "23",
+            "chars": 237
+          }
+        ]
+      },
+      {
+        "title": "3. 电子宠物：复杂性只是换了地方",
+        "anchor": "3",
+        "chars": 1953,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "3.1 1997 年：三个按钮，一块小屏幕",
+            "anchor": "31-1997",
+            "chars": 573
+          },
+          {
+            "title": "3.2 它为什么会成为现象级产品",
+            "anchor": "32",
+            "chars": 394
+          },
+          {
+            "title": "3.3 如果让 1997 年的 AI 来许这个愿",
+            "anchor": "33-1997-ai",
+            "chars": 953
+          }
+        ]
+      },
+      {
+        "title": "4. 讲课内容是怎么定下来的",
+        "anchor": "4",
+        "chars": 1323,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "4.1 软件工程面对的是一个开放世界",
+            "anchor": "41",
+            "chars": 465
+          }
+        ]
+      },
+      {
+        "title": "5. 当\"干活\"变便宜，抽象还要不要",
+        "anchor": "5",
+        "chars": 2059,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "5.1 agent 可能不 care 了",
+            "anchor": "51-agent-care",
+            "chars": 454
+          },
+          {
+            "title": "5.2 一个自己的观点：抽象是与人类对齐",
+            "anchor": "52",
+            "chars": 999
+          }
+        ]
+      },
+      {
+        "title": "6. 身边那些还没做好的事",
+        "anchor": "6",
+        "chars": 2429,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "6.1 饭卡：一次刷卡背后的对齐问题",
+            "anchor": "61",
+            "chars": 1217
+          },
+          {
+            "title": "6.2 幻灯片：为什么不能拖过去就放",
+            "anchor": "62",
+            "chars": 539
+          },
+          {
+            "title": "6.3 监考：每三十个人一个，一个都省不了",
+            "anchor": "63",
+            "chars": 591
+          }
+        ]
+      },
+      {
+        "title": "7. Just-in-Time：解释器是免费的 profiler",
+        "anchor": "7-just-in-time-profiler",
+        "chars": 2153,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "7.1 那软件系统呢",
+            "anchor": "71",
+            "chars": 244
+          }
+        ]
+      },
+      {
+        "title": "8. 软件产品一直在 Just-in-Time 地生长",
+        "anchor": "8-just-in-time",
+        "chars": 1570,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "8.1 Thefacebook：今天长这样，一定没人用",
+            "anchor": "81-thefacebook",
+            "chars": 142
+          },
+          {
+            "title": "8.2 从 Burbn 到 Instagram：日志里没有的那一列",
+            "anchor": "82-burbn-instagram",
+            "chars": 793
+          }
+        ]
+      },
+      {
+        "title": "9. 把架构当成模型：运行中的软件也能改",
+        "anchor": "9",
+        "chars": 1196,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "10. Implementation is just a cache",
+        "anchor": "10-implementation-is-just-a-cache",
+        "chars": 1585,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "10.1 2026 年的一篇论文：把 KV store 的实现当缓存",
+            "anchor": "101-2026-kv-store",
+            "chars": 810
+          }
+        ]
+      },
+      {
+        "title": "11. 真正值钱的是 know-how",
+        "anchor": "11-know-how",
+        "chars": 2186,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "11.1 Malleable software：我对每一件事都不满意",
+            "anchor": "111-malleable-software",
+            "chars": 575
+          },
+          {
+            "title": "11.2 被删掉的那句话：AlphaZero 与\"赌\"",
+            "anchor": "112-alphazero",
+            "chars": 765
+          },
+          {
+            "title": "11.3 把模型当成一辆车",
+            "anchor": "113",
+            "chars": 138
+          }
+        ]
+      },
+      {
+        "title": "12. 好 paper 长什么样",
+        "anchor": "12-paper",
+        "chars": 1089,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "13. Delta Debugging：昨天还能跑，今天就不行了",
+        "anchor": "13-delta-debugging",
+        "chars": 1743,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "13.1 把\"缩小范围\"变成可以自动跑的实验",
+            "anchor": "131",
+            "chars": 1126
+          }
+        ]
+      },
+      {
+        "title": "14. 哪些想法经得起回看",
+        "anchor": "14",
+        "chars": 2210,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "15. 群体智能，和一座自娱自乐的金字塔",
+        "anchor": "15",
+        "chars": 1978,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "16. 谁来做那些暂时等不到反馈的事",
+        "anchor": "16",
+        "chars": 604,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "17. Anyone × Anything：一张进度矩阵",
+        "anchor": "17-anyone-anything",
+        "chars": 1379,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "附：官方参考与延伸阅读",
+        "anchor": "_2",
+        "chars": 1323,
+        "imgs": 0,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 开篇：站在 anyone can build anything 的十字路口",
+          "2. 软件是复杂性的容器"
+        ],
+        "chars": 4450
+      },
+      {
+        "segs": [
+          "3. 电子宠物：复杂性只是换了地方",
+          "4. 讲课内容是怎么定下来的",
+          "5. 当\"干活\"变便宜，抽象还要不要"
+        ],
+        "chars": 5335
+      },
+      {
+        "segs": [
+          "6. 身边那些还没做好的事",
+          "7. Just-in-Time：解释器是免费的 profiler"
+        ],
+        "chars": 4582
+      },
+      {
+        "segs": [
+          "8. 软件产品一直在 Just-in-Time 地生长",
+          "9. 把架构当成模型：运行中的软件也能改",
+          "10. Implementation is just a cache"
+        ],
+        "chars": 4351
+      },
+      {
+        "segs": [
+          "11. 真正值钱的是 know-how",
+          "12. 好 paper 长什么样",
+          "13. Delta Debugging：昨天还能跑，今天就不行了"
+        ],
+        "chars": 5018
+      },
+      {
+        "segs": [
+          "14. 哪些想法经得起回看",
+          "15. 群体智能，和一座自娱自乐的金字塔",
+          "16. 谁来做那些暂时等不到反馈的事"
+        ],
+        "chars": 4792
+      },
+      {
+        "segs": [
+          "17. Anyone × Anything：一张进度矩阵",
+          "附：官方参考与延伸阅读"
+        ],
+        "chars": 2702
+      }
+    ]
+  },
+  {
+    "num": "17",
+    "title": "软件工程中的人类因素",
+    "totalChars": 23016,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 609,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_2",
+        "chars": 238,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 开篇：AI 耿同学来了",
+        "anchor": "1-ai",
+        "chars": 2583,
+        "imgs": 4,
+        "h3": [
+          {
+            "title": "1.1 开脑洞这件事，人类没输过",
+            "anchor": "11",
+            "chars": 477
+          },
+          {
+            "title": "1.2 一个更严肃的版本：AI 耿同学",
+            "anchor": "12-ai",
+            "chars": 398
+          },
+          {
+            "title": "1.3 Test-time scaling 最朴素的打开方式：枚举",
+            "anchor": "13-test-time-scaling",
+            "chars": 1145
+          }
+        ]
+      },
+      {
+        "title": "2. 学校发 Token 了",
+        "anchor": "2-token",
+        "chars": 742,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "2.1 坏消息：这个产品的设计",
+            "anchor": "21",
+            "chars": 363
+          }
+        ]
+      },
+      {
+        "title": "3. 人因软件工程：软件背后的人",
+        "anchor": "3",
+        "chars": 1888,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "3.1 AI 来了，旧问题翻篇了",
+            "anchor": "31-ai",
+            "chars": 835
+          },
+          {
+            "title": "3.2 技术世界之外，还有一个人造的世界",
+            "anchor": "32",
+            "chars": 423
+          }
+        ]
+      },
+      {
+        "title": "4. 为什么会有大厂、小厂和初创企业",
+        "anchor": "4",
+        "chars": 687,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "5. 高级智力一直是极度稀缺的资源",
+        "anchor": "5",
+        "chars": 632,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "6. 给全校同学分 Token",
+        "anchor": "6-token",
+        "chars": 1255,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "7. 一万亿元，发改委说了算吗？",
+        "anchor": "7",
+        "chars": 567,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "8. 管理的金字塔",
+        "anchor": "8",
+        "chars": 1773,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "8.1 两个几乎一样的产品，为什么会同时存在",
+            "anchor": "81",
+            "chars": 698
+          },
+          {
+            "title": "8.2 组织的递归结构",
+            "anchor": "82",
+            "chars": 838
+          }
+        ]
+      },
+      {
+        "title": "9. 该不该 complain “像素级复刻”",
+        "anchor": "9-complain",
+        "chars": 644,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "10. 螺丝钉、交付与生产资料",
+        "anchor": "10",
+        "chars": 1224,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "10.1 谁掌握生产资料，谁就掌握分配权",
+            "anchor": "101",
+            "chars": 565
+          }
+        ]
+      },
+      {
+        "title": "11. 政治课是怎么进课表的",
+        "anchor": "11_1",
+        "chars": 768,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "12. 办公室政治：管理的目标有多低",
+        "anchor": "12",
+        "chars": 2339,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "12.1 赛马这笔账",
+            "anchor": "121",
+            "chars": 946
+          },
+          {
+            "title": "12.2 管理的本质是上下文工程",
+            "anchor": "122",
+            "chars": 658
+          }
+        ]
+      },
+      {
+        "title": "13. 大厂的本质就是人情世故",
+        "anchor": "13",
+        "chars": 787,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "14. 架构即政治",
+        "anchor": "14",
+        "chars": 1381,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "14.1 Reward hacking 几乎不可避免",
+            "anchor": "141-reward-hacking",
+            "chars": 488
+          }
+        ]
+      },
+      {
+        "title": "15. 开源社区也逃不掉政治",
+        "anchor": "15",
+        "chars": 966,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "16. 保研的各位不也是吗",
+        "anchor": "16",
+        "chars": 784,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "17. 免责机制与新办公室政治",
+        "anchor": "17",
+        "chars": 1174,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "17.1 流程首先是免责机制",
+            "anchor": "171",
+            "chars": 842
+          }
+        ]
+      },
+      {
+        "title": "18. 中国做题家的零风险偏好",
+        "anchor": "18",
+        "chars": 427,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "19. 轮到你签字了",
+        "anchor": "19",
+        "chars": 671,
+        "imgs": 1,
+        "h3": []
+      },
+      {
+        "title": "附录：课堂未展示的幻灯片",
+        "anchor": "_3",
+        "chars": 601,
+        "imgs": 2,
+        "h3": []
+      },
+      {
+        "title": "附：官方参考与延伸阅读",
+        "anchor": "_4",
+        "chars": 744,
+        "imgs": 0,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 开篇：AI 耿同学来了",
+          "2. 学校发 Token 了"
+        ],
+        "chars": 4172
+      },
+      {
+        "segs": [
+          "3. 人因软件工程：软件背后的人",
+          "4. 为什么会有大厂、小厂和初创企业",
+          "5. 高级智力一直是极度稀缺的资源",
+          "6. 给全校同学分 Token",
+          "7. 一万亿元，发改委说了算吗？"
+        ],
+        "chars": 5029
+      },
+      {
+        "segs": [
+          "8. 管理的金字塔",
+          "9. 该不该 complain “像素级复刻”",
+          "10. 螺丝钉、交付与生产资料",
+          "11. 政治课是怎么进课表的"
+        ],
+        "chars": 4409
+      },
+      {
+        "segs": [
+          "12. 办公室政治：管理的目标有多低",
+          "13. 大厂的本质就是人情世故",
+          "14. 架构即政治",
+          "15. 开源社区也逃不掉政治"
+        ],
+        "chars": 5473
+      },
+      {
+        "segs": [
+          "16. 保研的各位不也是吗",
+          "17. 免责机制与新办公室政治",
+          "18. 中国做题家的零风险偏好",
+          "19. 轮到你签字了",
+          "附录：课堂未展示的幻灯片",
+          "附：官方参考与延伸阅读"
+        ],
+        "chars": 4401
+      }
+    ]
+  },
+  {
+    "num": "18",
+    "title": "课程总结 (人类版)",
+    "totalChars": 21231,
+    "segs": [
+      {
+        "title": "(章首)",
+        "anchor": null,
+        "chars": 627,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "目录",
+        "anchor": "_2",
+        "chars": 206,
+        "imgs": 0,
+        "h3": []
+      },
+      {
+        "title": "1. 量尺失效：从一次通过制的期末说起",
+        "anchor": "1",
+        "chars": 844,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "1.1 每周都是“眩晕瘫坐”",
+            "anchor": "11",
+            "chars": 431
+          }
+        ]
+      },
+      {
+        "title": "2. 从 assert 到 Rattle：三十年的预言，五年成真",
+        "anchor": "2-assert-rattle",
+        "chars": 3254,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "2.1 一段 2021 年的录像",
+            "anchor": "21-2021",
+            "chars": 1109
+          },
+          {
+            "title": "2.2 Rattle 与它的第 27 号 commit",
+            "anchor": "22-rattle-27-commit",
+            "chars": 434
+          },
+          {
+            "title": "2.3 “只要摸到边，事情就只会越来越好”",
+            "anchor": "23",
+            "chars": 578
+          },
+          {
+            "title": "2.4 蒸馏我自己：旧形态的大学还能存在多久？",
+            "anchor": "24",
+            "chars": 1085
+          }
+        ]
+      },
+      {
+        "title": "3. 蒸馏大家：评论与弹幕里的几个真问题",
+        "anchor": "3",
+        "chars": 3328,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "3.1 Review Agent 的树莓派：对齐为什么难",
+            "anchor": "31-review-agent",
+            "chars": 1040
+          },
+          {
+            "title": "3.2 “是我品味太差吗？”",
+            "anchor": "32",
+            "chars": 487
+          },
+          {
+            "title": "3.3 经验写成 Skill，换道题还管用吗？",
+            "anchor": "33-skill",
+            "chars": 1607
+          }
+        ]
+      },
+      {
+        "title": "4. 古法课程总结：软件工程到底在交付什么",
+        "anchor": "4",
+        "chars": 2752,
+        "imgs": 1,
+        "h3": [
+          {
+            "title": "4.1 软件工程专业的同学，毕业时应该是什么样？",
+            "anchor": "41",
+            "chars": 480
+          },
+          {
+            "title": "4.2 当基本假设动摇：代码太复杂，人读不过来",
+            "anchor": "42",
+            "chars": 733
+          },
+          {
+            "title": "4.3 图灵奖的思考还在，学它的台阶少了",
+            "anchor": "43",
+            "chars": 336
+          }
+        ]
+      },
+      {
+        "title": "5. 工业界在崩溃：从 Chaos Monkey 到 Chaos Loop",
+        "anchor": "5-chaos-monkey-chaos-loop",
+        "chars": 1562,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "5.1 从 Chaos Monkey 到 Chaos Loop",
+            "anchor": "51-chaos-monkey-chaos-loop",
+            "chars": 643
+          },
+          {
+            "title": "5.2 真正的 Agentic Production 上线了",
+            "anchor": "52-agentic-production",
+            "chars": 723
+          }
+        ]
+      },
+      {
+        "title": "6. 学术界也在崩溃：paper 不如一个 prompt",
+        "anchor": "6-paper-prompt",
+        "chars": 2606,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "6.1 遍地 low-quality artifact",
+            "anchor": "61-low-quality-artifact",
+            "chars": 568
+          },
+          {
+            "title": "6.2 矢量图、随机数与 placeholder",
+            "anchor": "62-placeholder",
+            "chars": 759
+          },
+          {
+            "title": "6.3 一行 #define recompile",
+            "anchor": "63-define-recompile",
+            "chars": 1006
+          }
+        ]
+      },
+      {
+        "title": "7. 回到当下：token、肉身与 harness",
+        "anchor": "7-token-harness",
+        "chars": 2456,
+        "imgs": 2,
+        "h3": [
+          {
+            "title": "7.1 肉身的成长速度，跟不上模型的输出速度",
+            "anchor": "71",
+            "chars": 490
+          },
+          {
+            "title": "7.2 现场演示：让 AI 读《科学革命的结构》",
+            "anchor": "72-ai",
+            "chars": 892
+          },
+          {
+            "title": "7.3 副驾上的超级智能",
+            "anchor": "73",
+            "chars": 794
+          }
+        ]
+      },
+      {
+        "title": "8. 智力不再稀缺以后：新时代的软件危机",
+        "anchor": "8",
+        "chars": 1835,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "8.1 Just-in-time self-evolution",
+            "anchor": "81-just-in-time-self-evolution",
+            "chars": 881
+          },
+          {
+            "title": "8.2 最后一个名额，三个成功的项目",
+            "anchor": "82",
+            "chars": 514
+          }
+        ]
+      },
+      {
+        "title": "9. 国宴上的铝盘：历史给未来的答案",
+        "anchor": "9",
+        "chars": 1937,
+        "imgs": 3,
+        "h3": [
+          {
+            "title": "9.1 从最珍贵的金属到易拉罐",
+            "anchor": "91",
+            "chars": 806
+          },
+          {
+            "title": "9.2 卖铲子的人，和下一阶导数",
+            "anchor": "92",
+            "chars": 260
+          },
+          {
+            "title": "9.3 一把伞，以及被软件环绕的世界",
+            "anchor": "93",
+            "chars": 741
+          }
+        ]
+      },
+      {
+        "title": "附：官方参考与延伸阅读",
+        "anchor": "_3",
+        "chars": 277,
+        "imgs": 0,
+        "h3": []
+      }
+    ],
+    "draftSlices": [
+      {
+        "segs": [
+          "(章首)",
+          "目录",
+          "1. 量尺失效：从一次通过制的期末说起",
+          "2. 从 assert 到 Rattle：三十年的预言，五年成真"
+        ],
+        "chars": 4931
+      },
+      {
+        "segs": [
+          "3. 蒸馏大家：评论与弹幕里的几个真问题",
+          "4. 古法课程总结：软件工程到底在交付什么"
+        ],
+        "chars": 6080
+      },
+      {
+        "segs": [
+          "5. 工业界在崩溃：从 Chaos Monkey 到 Chaos Loop",
+          "6. 学术界也在崩溃：paper 不如一个 prompt"
+        ],
+        "chars": 4168
+      },
+      {
+        "segs": [
+          "7. 回到当下：token、肉身与 harness",
+          "8. 智力不再稀缺以后：新时代的软件危机"
+        ],
+        "chars": 4291
+      },
+      {
+        "segs": [
+          "9. 国宴上的铝盘：历史给未来的答案",
+          "附：官方参考与延伸阅读"
+        ],
+        "chars": 2214
+      }
+    ]
   }
 ]

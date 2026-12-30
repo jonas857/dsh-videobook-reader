@@ -11,14 +11,14 @@
 ## 二、安装（3 步）
 
 1. **解压**本压缩包到任意目录，例如：
-   `D:\tools\dsh-videobook-reader-1.3.0\`
+   `D:\tools\dsh-videobook-reader-1.4.0\`
    解压后应能看到 `plugin\`、`INSTALL.md`、`README.md`、`LICENSE`、`NOTICE.md`。
    （压缩包来自 <https://github.com/jonas857/dsh-videobook-reader/releases>）
 
 2. 在 DSH 里让 Agent 执行（把路径换成你解压出来的 `plugin` 目录的**绝对路径**）：
 
    ```
-   plugin_manager install_bundle target=D:\tools\dsh-videobook-reader-1.3.0\plugin
+   plugin_manager install_bundle target=D:\tools\dsh-videobook-reader-1.4.0\plugin
    ```
 
    或者在「设置 → 插件 → 安装」里选择本地目录安装，指向同一个 `plugin` 目录。
@@ -28,8 +28,8 @@
 
 ## 三、使用
 
-- **目录**：左栏 15 章 + 当前章的小节大纲，点击跳转；目录栏可在「切片 / 小节」间切换
-- **学习切片**：全书 68 片，每片 6–16 分钟，片头有导读和「本片术语」，片尾 3 道自测题
+- **目录**：左栏 18 章 + 当前章的小节大纲，点击跳转；目录栏可在「切片 / 小节」间切换
+- **学习切片**：全书 107 片，每片 6–16 分钟，片头有导读和「本片术语」，片尾 3 道自测题
   （辨析选择 → 应用迁移 → 开放大题），写完可「让助教批改」发到问答会话
 - **检索**：顶栏搜索框跨全书搜索，点结果跳到段落并闪烁
 - **高亮 / 笔记 / 书签**：选中正文 → 浮出工具条；点段落右侧圆点为整段写笔记
